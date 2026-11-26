@@ -1,19 +1,34 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>QA Infotech | Web Development, Digital Marketing, CCTV & Computer Maintenance</title>
-    <meta name="description" content="QA Infotech offers premier IT solutions including Web Development, Digital Marketing, HD CCTV Security Systems, and Computer Maintenance AMC services. Contact +91 92486 36887.">
-    
+    <title>CCTV Installation &amp; Computer AMC Services in Hyderabad | QA Infotech</title>
+    <meta name="description"
+        content="QA Infotech provides professional CCTV camera installation, HD &amp; IP surveillance systems, DVR/NVR setup, computer maintenance and Annual Maintenance Contracts (AMC) for offices and businesses in Hyderabad. Call +91 92486 36887.">
+    <meta name="keywords"
+        content="CCTV Installation Services, CCTV Camera Installation, CCTV Security Systems, CCTV Surveillance Solutions, Computer Maintenance Services, Computer AMC Services, Annual Maintenance Contracts, Office IT Maintenance, CCTV Installation Company in Hyderabad">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="QA Infotech">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="QA Infotech">
+    <meta property="og:title" content="CCTV Installation &amp; Computer AMC Services in Hyderabad | QA Infotech">
+    <meta property="og:description"
+        content="Professional CCTV camera installation, surveillance systems, computer maintenance and Annual Maintenance Contracts for offices, commercial spaces and residential properties.">
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -51,50 +66,112 @@
             }
         }
     </script>
-    
+
     <style>
-        /* Custom Keyframe Animations & Utilities */
-        @keyframes float {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-10px); }
-        }
         @keyframes pulseGlow {
-            0%, 100% { transform: scale(1); opacity: 1; }
-            50% { transform: scale(1.08); opacity: 0.85; }
+
+            0%,
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+
+            50% {
+                transform: scale(1.08);
+                opacity: 0.85;
+            }
         }
-        .animate-float {
-            animation: float 4s ease-in-out infinite;
-        }
+
         .animate-pulse-slow {
             animation: pulseGlow 2.5s infinite;
         }
-        
-        /* Glassmorphism Styles */
+
+        /* Glassmorphism */
         .glass-card {
             background: rgba(10, 25, 47, 0.7);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        .glass-light {
-            background: rgba(255, 255, 255, 0.85);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(226, 232, 240, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.08);
         }
 
-        /* Scroll Reveal Effect */
+        /* Scroll Reveal */
         .reveal {
             opacity: 0;
-            transform: translateY(30px);
+            transform: translateY(28px);
             transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
         }
+
         .reveal.active {
             opacity: 1;
             transform: translateY(0);
         }
+
+        /* Sticky header offset for anchor navigation */
+        section[id] {
+            scroll-margin-top: 88px;
+        }
+
+        /* Image frames: a gradient + icon sits behind each photo so a
+           missing/blocked image never shows a broken-image icon */
+        .img-frame img {
+            transition: transform 0.6s ease;
+        }
+
+        .img-frame:hover img {
+            transform: scale(1.04);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reveal {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+
+            .animate-pulse-slow {
+                animation: none;
+            }
+
+            .img-frame:hover img {
+                transform: none;
+            }
+        }
     </style>
+
+    <!-- Structured Data: verified company details only -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "QA Infotech",
+        "description": "QA Infotech provides professional CCTV camera installation, HD and IP surveillance systems, DVR/NVR setup, computer maintenance and Annual Maintenance Contract (AMC) services for offices, commercial spaces and residential properties in Hyderabad.",
+        "telephone": "+91-9248636887",
+        "email": "info@qainfotech.in",
+        "areaServed": {
+            "@type": "City",
+            "name": "Hyderabad"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+                "opens": "09:00",
+                "closes": "20:00"
+            }
+        ],
+        "knowsAbout": [
+            "CCTV Installation",
+            "CCTV Surveillance Systems",
+            "IP Camera Installation",
+            "DVR and NVR Installation",
+            "Computer Maintenance",
+            "Annual Maintenance Contracts",
+            "Office IT Infrastructure Support"
+        ]
+    }
+    </script>
 </head>
+
 <body class="bg-slate-50 text-slate-800 font-sans antialiased overflow-x-hidden">
 
     <!-- TOP ANNOUNCEMENT / CONTACT BAR -->
@@ -105,7 +182,8 @@
                     <i class="fa-solid fa-phone text-brand-orange"></i>
                     <span class="font-medium">+91 92486 36887</span>
                 </a>
-                <a href="mailto:info@qainfotech.in" class="hover:text-brand-orange transition-colors hidden md:flex items-center gap-2">
+                <a href="mailto:info@qainfotech.in"
+                    class="hover:text-brand-orange transition-colors hidden md:flex items-center gap-2">
                     <i class="fa-solid fa-envelope text-corporate-blue"></i>
                     <span>info@qainfotech.in</span>
                 </a>
@@ -113,7 +191,7 @@
             <div class="flex items-center space-x-6 text-xs">
                 <span class="flex items-center gap-1.5 text-emerald-400">
                     <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-                    24/7 IT Support Available
+                    CCTV &amp; IT Support Available
                 </span>
                 <span class="text-slate-400 hidden lg:inline">Mon - Sat: 9:00 AM - 8:00 PM</span>
             </div>
@@ -121,343 +199,1113 @@
     </div>
 
     <!-- STICKY NAVBAR -->
-    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm transition-all duration-300" id="main-header">
+    <header
+        class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm transition-all duration-300"
+        id="main-header">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
-                
+
                 <!-- OFFICIAL QA INFOTECH BRAND LOGO -->
                 <a href="#home" class="flex items-center group focus:outline-none" aria-label="QA Infotech Home">
-                    <svg class="h-12 sm:h-14 w-auto transition-transform duration-300 group-hover:scale-[1.02]" viewBox="0 0 430 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <svg class="h-11 sm:h-14 w-auto transition-transform duration-300 group-hover:scale-[1.02]"
+                        viewBox="0 0 430 115" fill="none" xmlns="http://www.w3.org/2000/svg" role="img"
+                        aria-label="QA Infotech logo">
                         <defs>
-                            <linearGradient id="qaBlueGrad" x1="25" y1="30" x2="145" y2="95" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#0056D2"/>
-                                <stop offset="100%" stop-color="#002868"/>
+                            <linearGradient id="qaBlueGrad" x1="25" y1="30" x2="145" y2="95"
+                                gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#0056D2" />
+                                <stop offset="100%" stop-color="#002868" />
                             </linearGradient>
-                            <linearGradient id="textBlueGrad" x1="175" y1="25" x2="415" y2="75" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#0056D2"/>
-                                <stop offset="100%" stop-color="#002B70"/>
+                            <linearGradient id="textBlueGrad" x1="175" y1="25" x2="415" y2="75"
+                                gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#0056D2" />
+                                <stop offset="100%" stop-color="#002B70" />
                             </linearGradient>
-                            <linearGradient id="swooshOrangeGrad" x1="15" y1="95" x2="165" y2="20" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#FF5500"/>
-                                <stop offset="55%" stop-color="#FF7A00"/>
-                                <stop offset="100%" stop-color="#FFA500"/>
+                            <linearGradient id="swooshOrangeGrad" x1="15" y1="95" x2="165" y2="20"
+                                gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#FF5500" />
+                                <stop offset="55%" stop-color="#FF7A00" />
+                                <stop offset="100%" stop-color="#FFA500" />
                             </linearGradient>
                         </defs>
 
-                        <!-- Globe Network Arc (Top-Left) -->
+                        <!-- Globe Network Arc -->
                         <g stroke="#334155" stroke-width="2.4" stroke-linecap="round">
-                            <path d="M 35 64 A 46 46 0 0 1 116 24" stroke="#0044AA" stroke-width="2.8"/>
-                            <path d="M 41 44 Q 68 38 94 21"/>
-                            <path d="M 36 58 Q 62 52 84 37"/>
-                            <path d="M 60 22 Q 48 42 46 61"/>
-                            <path d="M 83 18 Q 70 36 67 51"/>
+                            <path d="M 35 64 A 46 46 0 0 1 116 24" stroke="#0044AA" stroke-width="2.8" />
+                            <path d="M 41 44 Q 68 38 94 21" />
+                            <path d="M 36 58 Q 62 52 84 37" />
+                            <path d="M 60 22 Q 48 42 46 61" />
+                            <path d="M 83 18 Q 70 36 67 51" />
                         </g>
 
                         <!-- Bold 'QA' Monogram -->
-                        <g fill="url(#qaBlueGrad)" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="800" font-size="64" letter-spacing="-2">
+                        <g fill="url(#qaBlueGrad)" font-family="'Plus Jakarta Sans', 'Inter', sans-serif"
+                            font-weight="800" font-size="64" letter-spacing="-2">
                             <text x="34" y="88">QA</text>
                         </g>
-                        <!-- Q Tail Accent -->
-                        <path d="M 73 76 L 91 93 L 78 93 L 64 80 Z" fill="#002868"/>
+                        <path d="M 73 76 L 91 93 L 78 93 L 64 80 Z" fill="#002868" />
 
-                        <!-- Dynamic Orange Orbit Swoosh -->
-                        <path d="M 136 44 C 154 21, 134 9, 92 22 C 44 37, 11 72, 16 92 C 20 107, 50 106, 86 93 C 54 101, 29 98, 26 85 C 22 68, 52 40, 95 27 C 127 17, 141 26, 132 45 Z" fill="url(#swooshOrangeGrad)"/>
+                        <!-- Orange Orbit Swoosh -->
+                        <path
+                            d="M 136 44 C 154 21, 134 9, 92 22 C 44 37, 11 72, 16 92 C 20 107, 50 106, 86 93 C 54 101, 29 98, 26 85 C 22 68, 52 40, 95 27 C 127 17, 141 26, 132 45 Z"
+                            fill="url(#swooshOrangeGrad)" />
 
-                        <!-- Vertical Divider Line -->
-                        <line x1="163" y1="16" x2="163" y2="98" stroke="#CBD5E1" stroke-width="2"/>
+                        <!-- Divider -->
+                        <line x1="163" y1="16" x2="163" y2="98" stroke="#CBD5E1" stroke-width="2" />
 
                         <!-- 'Infotech' Wordmark -->
-                        <text x="177" y="70" fill="url(#textBlueGrad)" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="800" font-size="52" letter-spacing="-1">Infotech</text>
+                        <text x="177" y="70" fill="url(#textBlueGrad)"
+                            font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="800" font-size="52"
+                            letter-spacing="-1">Infotech</text>
 
-                        <!-- Tagline: Innovate • Connect • Grow -->
-                        <g font-family="'Inter', sans-serif" font-weight="600" font-size="14.5" fill="#1E3A8A" letter-spacing="0.4">
+                        <!-- Tagline -->
+                        <g font-family="'Inter', sans-serif" font-weight="600" font-size="14.5" fill="#1E3A8A"
+                            letter-spacing="0.4">
                             <text x="179" y="93">Innovate</text>
-                            <circle cx="250" cy="88.5" r="3.5" fill="#FF6B00"/>
+                            <circle cx="250" cy="88.5" r="3.5" fill="#FF6B00" />
                             <text x="262" y="93">Connect</text>
-                            <circle cx="333" cy="88.5" r="3.5" fill="#FF6B00"/>
+                            <circle cx="333" cy="88.5" r="3.5" fill="#FF6B00" />
                             <text x="345" y="93">Grow</text>
                         </g>
                     </svg>
                 </a>
 
                 <!-- DESKTOP NAVIGATION LINKS -->
-                <nav class="hidden md:flex items-center space-x-1 lg:space-x-2 font-medium text-slate-700">
-                    <a href="#home" class="nav-link px-3 py-2 rounded-lg text-sm hover:text-corporate-blue hover:bg-slate-100 transition-all active-nav">Home</a>
-                    <a href="#about" class="nav-link px-3 py-2 rounded-lg text-sm hover:text-corporate-blue hover:bg-slate-100 transition-all">About Us</a>
-                    <a href="#services" class="nav-link px-3 py-2 rounded-lg text-sm hover:text-corporate-blue hover:bg-slate-100 transition-all">Services</a>
-                    <a href="#why-us" class="nav-link px-3 py-2 rounded-lg text-sm hover:text-corporate-blue hover:bg-slate-100 transition-all">Why Choose Us</a>
-                    <a href="#contact" class="nav-link px-3 py-2 rounded-lg text-sm hover:text-corporate-blue hover:bg-slate-100 transition-all">Contact</a>
+                <nav class="hidden lg:flex items-center space-x-1 font-medium text-slate-700"
+                    aria-label="Primary navigation">
+                    <a href="#home"
+                        class="nav-link px-3 py-2 rounded-lg text-sm hover:text-corporate-blue hover:bg-slate-100 transition-all">Home</a>
+                    <a href="#cctv"
+                        class="nav-link px-3 py-2 rounded-lg text-sm hover:text-corporate-blue hover:bg-slate-100 transition-all">CCTV
+                        Solutions</a>
+                    <a href="#amc"
+                        class="nav-link px-3 py-2 rounded-lg text-sm hover:text-corporate-blue hover:bg-slate-100 transition-all">Computer
+                        AMC</a>
+                    <a href="#other-services"
+                        class="nav-link px-3 py-2 rounded-lg text-sm hover:text-corporate-blue hover:bg-slate-100 transition-all">Other
+                        Services</a>
+                    <a href="#about"
+                        class="nav-link px-3 py-2 rounded-lg text-sm hover:text-corporate-blue hover:bg-slate-100 transition-all">About
+                        Us</a>
+                    <a href="#contact"
+                        class="nav-link px-3 py-2 rounded-lg text-sm hover:text-corporate-blue hover:bg-slate-100 transition-all">Contact</a>
                 </nav>
 
                 <!-- DESKTOP CTA BUTTONS -->
                 <div class="hidden lg:flex items-center gap-3">
-                    <a href="tel:+919248636887" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-corporate-blue bg-corporate-light hover:bg-blue-100 rounded-lg transition-all">
+                    <a href="tel:+919248636887"
+                        class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-corporate-blue bg-corporate-light hover:bg-blue-100 rounded-lg transition-all">
                         <i class="fa-solid fa-phone-volume"></i>
                         <span>+91 92486 36887</span>
                     </a>
-                    <a href="#contact" class="px-5 py-2.5 text-sm font-bold text-white bg-gradient-to-r from-brand-orange to-amber-600 hover:from-brand-orangeHover hover:to-amber-700 rounded-lg shadow-md hover:shadow-glow-orange transition-all duration-300">
-                        Get a Quote
+                    <a href="#contact" onclick="preselectService('CCTV &amp; Security Camera Installation')"
+                        class="px-5 py-2.5 text-sm font-bold text-white bg-gradient-to-r from-brand-orange to-amber-600 hover:from-brand-orangeHover hover:to-amber-700 rounded-lg shadow-md hover:shadow-glow-orange transition-all duration-300">
+                        Get CCTV Quote
                     </a>
                 </div>
 
                 <!-- MOBILE MENU BUTTON -->
-                <button id="mobile-menu-btn" aria-label="Toggle Navigation Menu" class="md:hidden p-2 rounded-lg text-slate-700 hover:text-corporate-blue hover:bg-slate-100 focus:outline-none">
+                <button id="mobile-menu-btn" aria-label="Toggle Navigation Menu" aria-expanded="false"
+                    aria-controls="mobile-menu"
+                    class="lg:hidden p-2 rounded-lg text-slate-700 hover:text-corporate-blue hover:bg-slate-100 focus:outline-none">
                     <i class="fa-solid fa-bars text-2xl" id="menu-icon"></i>
                 </button>
             </div>
         </div>
 
         <!-- MOBILE DRAWER MENU -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3 shadow-xl">
-            <a href="#home" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-semibold text-slate-800 hover:bg-slate-100 hover:text-corporate-blue">Home</a>
-            <a href="#about" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-semibold text-slate-800 hover:bg-slate-100 hover:text-corporate-blue">About Us</a>
-            <a href="#services" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-semibold text-slate-800 hover:bg-slate-100 hover:text-corporate-blue">Services</a>
-            <a href="#why-us" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-semibold text-slate-800 hover:bg-slate-100 hover:text-corporate-blue">Why Choose Us</a>
-            <a href="#contact" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-semibold text-slate-800 hover:bg-slate-100 hover:text-corporate-blue">Contact</a>
-            
+        <div id="mobile-menu"
+            class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-2 shadow-xl">
+            <a href="#home"
+                class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-semibold text-slate-800 hover:bg-slate-100 hover:text-corporate-blue">Home</a>
+            <a href="#cctv"
+                class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-semibold text-slate-800 hover:bg-slate-100 hover:text-corporate-blue">CCTV
+                Solutions</a>
+            <a href="#amc"
+                class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-semibold text-slate-800 hover:bg-slate-100 hover:text-corporate-blue">Computer
+                AMC</a>
+            <a href="#other-services"
+                class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-semibold text-slate-800 hover:bg-slate-100 hover:text-corporate-blue">Other
+                Services</a>
+            <a href="#about"
+                class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-semibold text-slate-800 hover:bg-slate-100 hover:text-corporate-blue">About
+                Us</a>
+            <a href="#contact"
+                class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-semibold text-slate-800 hover:bg-slate-100 hover:text-corporate-blue">Contact</a>
+
             <div class="pt-4 border-t border-slate-100 flex flex-col gap-3">
-                <a href="tel:+919248636887" class="flex items-center justify-center gap-2 py-3 font-semibold text-corporate-blue bg-blue-50 rounded-lg">
+                <a href="tel:+919248636887"
+                    class="flex items-center justify-center gap-2 py-3 font-semibold text-corporate-blue bg-blue-50 rounded-lg">
                     <i class="fa-solid fa-phone"></i>
                     <span>Call: +91 92486 36887</span>
                 </a>
-                <a href="#contact" class="block text-center py-3 font-bold text-white bg-brand-orange hover:bg-brand-orangeHover rounded-lg shadow-md">
-                    Get Free Consultation
+                <a href="https://wa.me/919248636887?text=Hello%20QA%20Infotech%2C%20I%20would%20like%20to%20enquire%20about%20CCTV%20installation%20and%20computer%20AMC%20services."
+                    target="_blank" rel="noopener noreferrer"
+                    class="flex items-center justify-center gap-2 py-3 font-semibold text-white bg-emerald-600 hover:bg-emerald-700 rounded-lg">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>WhatsApp Enquiry</span>
+                </a>
+                <a href="#contact" onclick="preselectService('CCTV &amp; Security Camera Installation')"
+                    class="block text-center py-3 font-bold text-white bg-brand-orange hover:bg-brand-orangeHover rounded-lg shadow-md">
+                    Get a Free CCTV Consultation
                 </a>
             </div>
         </div>
     </header>
 
-    <!-- HERO SECTION WITH CANVAS PARTICLES -->
-    <section id="home" class="relative min-h-[90vh] bg-gradient-to-br from-navy-950 via-navy-900 to-corporate-darkBlue text-white overflow-hidden flex items-center">
-        <!-- Interactive Canvas Background -->
-        <canvas id="particles-canvas" class="absolute inset-0 w-full h-full z-0 opacity-40"></canvas>
-        
-        <!-- Subtle Glow Overlay -->
-        <div class="absolute -top-40 -left-40 w-96 h-96 bg-corporate-blue/20 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="absolute -bottom-40 -right-40 w-96 h-96 bg-brand-orange/20 rounded-full blur-3xl pointer-events-none"></div>
+    <!-- HERO SECTION -->
+    <section id="home"
+        class="relative bg-gradient-to-br from-navy-950 via-navy-900 to-corporate-darkBlue text-white overflow-hidden">
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-corporate-blue/20 rounded-full blur-3xl pointer-events-none">
+        </div>
+        <div
+            class="absolute -bottom-40 -right-40 w-96 h-96 bg-brand-orange/10 rounded-full blur-3xl pointer-events-none">
+        </div>
 
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
-            <div class="grid lg:grid-cols-12 gap-12 items-center">
-                
-                <!-- Left Hero Content -->
-                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800/80 border border-slate-700/80 text-brand-orange text-xs sm:text-sm font-semibold tracking-wide">
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+                <!-- LEFT: HERO CONTENT -->
+                <div class="lg:col-span-6 text-center lg:text-left">
+                    <div
+                        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800/80 border border-slate-700/80 text-brand-orange text-[11px] sm:text-xs font-bold tracking-widest uppercase">
                         <span class="w-2 h-2 rounded-full bg-brand-orange animate-ping"></span>
-                        INNOVATE • CONNECT • GROW
+                        CCTV Surveillance &bull; Computer AMC &bull; Hyderabad
                     </div>
 
-                    <h1 class="font-heading font-extrabold text-3xl sm:text-5xl lg:text-6xl tracking-tight leading-tight">
-                        Empowering Businesses with <span class="bg-gradient-to-r from-blue-400 via-indigo-300 to-brand-orange bg-clip-text text-transparent">End-to-End IT & Digital</span> Solutions.
+                    <h1
+                        class="mt-5 font-heading font-extrabold text-3xl sm:text-4xl lg:text-[2.9rem] tracking-tight leading-tight">
+                        Complete CCTV Security Solutions &amp;
+                        <span
+                            class="bg-gradient-to-r from-blue-400 to-brand-orange bg-clip-text text-transparent">Professional
+                            IT Maintenance</span>
+                        Services
                     </h1>
 
-                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-                        QA Infotech delivers enterprise-grade Web Development, targeted Digital Marketing, high-definition CCTV Surveillance Systems, and proactive Computer Maintenance AMC support.
+                    <p class="mt-5 text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Protect your property and keep your technology running smoothly with QA Infotech. We specialise
+                        in professional CCTV camera installation, surveillance systems, computer maintenance, and Annual
+                        Maintenance Contracts for businesses, offices, commercial spaces, and residential properties.
                     </p>
 
-                    <!-- CTAs -->
-                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
-                        <a href="#services" class="w-full sm:w-auto px-8 py-4 font-bold text-white bg-gradient-to-r from-corporate-blue to-corporate-royal hover:from-blue-600 hover:to-blue-800 rounded-xl shadow-glow transition-all duration-300 text-center flex items-center justify-center gap-3">
-                            <span>Explore Services</span>
-                            <i class="fa-solid fa-arrow-right text-sm"></i>
+                    <!-- PRIMARY CTAs -->
+                    <div
+                        class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3">
+                        <a href="#contact" onclick="preselectService('CCTV &amp; Security Camera Installation')"
+                            class="px-7 py-4 font-bold text-white bg-gradient-to-r from-brand-orange to-amber-600 hover:from-brand-orangeHover hover:to-amber-700 rounded-xl shadow-lg hover:shadow-glow-orange transition-all duration-300 flex items-center justify-center gap-3">
+                            <i class="fa-solid fa-video"></i>
+                            <span>Get a Free CCTV Consultation</span>
                         </a>
-                        <a href="https://wa.me/919248636887?text=Hello%20QA%20Infotech%2C%20I%20would%20like%20to%20inquire%20about%20your%20IT%20services." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 font-bold text-white bg-emerald-600 hover:bg-emerald-700 rounded-xl shadow-md transition-all duration-300 text-center flex items-center justify-center gap-3">
-                            <i class="fa-brands fa-whatsapp text-xl"></i>
-                            <span>Chat on WhatsApp</span>
+                        <a href="#amc"
+                            class="px-7 py-4 font-bold text-white border-2 border-slate-600 hover:border-corporate-blue hover:bg-corporate-blue/20 rounded-xl transition-all duration-300 flex items-center justify-center gap-3">
+                            <i class="fa-solid fa-desktop"></i>
+                            <span>Explore Computer AMC</span>
                         </a>
                     </div>
 
-                    <!-- Trust Stats Bar -->
-                    <div class="pt-8 border-t border-slate-800/80 grid grid-cols-3 gap-4 text-center lg:text-left">
-                        <div>
-                            <div class="font-heading font-extrabold text-2xl sm:text-3xl text-white">500+</div>
-                            <div class="text-xs sm:text-sm text-slate-400">Projects Delivered</div>
+                    <!-- WHATSAPP CONTACT -->
+                    <div class="mt-5">
+                        <a href="https://wa.me/919248636887?text=Hello%20QA%20Infotech%2C%20I%20would%20like%20to%20enquire%20about%20CCTV%20installation%20and%20computer%20AMC%20services."
+                            target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center gap-2 text-sm font-semibold text-emerald-400 hover:text-emerald-300 transition-colors">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>WhatsApp us on +91 92486 36887</span>
+                        </a>
+                    </div>
+
+                    <!-- TRUST STRIP (no unverified numbers) -->
+                    <div
+                        class="mt-9 pt-6 border-t border-slate-800/80 grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm text-left">
+                        <div class="flex items-center gap-2 text-slate-300">
+                            <i class="fa-solid fa-video text-brand-orange"></i>
+                            <span>Professional CCTV Installation</span>
                         </div>
-                        <div>
-                            <div class="font-heading font-extrabold text-2xl sm:text-3xl text-brand-orange">99.9%</div>
-                            <div class="text-xs sm:text-sm text-slate-400">Uptime & Support</div>
+                        <div class="flex items-center gap-2 text-slate-300">
+                            <i class="fa-solid fa-sliders text-corporate-blue"></i>
+                            <span>Customised AMC Plans</span>
                         </div>
-                        <div>
-                            <div class="font-heading font-extrabold text-2xl sm:text-3xl text-blue-400">100%</div>
-                            <div class="text-xs sm:text-sm text-slate-400">Client Satisfaction</div>
+                        <div class="flex items-center gap-2 text-slate-300">
+                            <i class="fa-solid fa-headset text-emerald-400"></i>
+                            <span>Installation &amp; Maintenance Support</span>
                         </div>
                     </div>
                 </div>
 
-                <!-- Right Hero Visual Card -->
-                <div class="lg:col-span-5 relative">
-                    <div class="glass-card p-6 sm:p-8 rounded-3xl shadow-2xl relative z-10 border border-slate-700/50 animate-float">
-                        
-                        <!-- Header badge inside card -->
-                        <div class="flex items-center justify-between border-b border-slate-700/60 pb-4 mb-6">
-                            <div class="flex items-center gap-3">
-                                <div class="w-3 h-3 rounded-full bg-red-500"></div>
-                                <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
-                                <div class="w-3 h-3 rounded-full bg-green-500"></div>
-                                <span class="text-xs font-mono text-slate-400 ml-2">QA-Tech-Hub v3.0</span>
-                            </div>
-                            <span class="px-2.5 py-1 text-[11px] font-bold bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 rounded-md">LIVE</span>
-                        </div>
+                <!-- RIGHT: HERO VISUAL -->
+                <div class="lg:col-span-6">
+                    <div class="relative max-w-xl mx-auto lg:mx-0 lg:ml-auto">
 
-                        <!-- Card Feature Items -->
-                        <div class="space-y-4">
-                            <!-- Core 1 -->
-                            <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 hover:border-corporate-blue transition-all flex items-center justify-between group">
-                                <div class="flex items-center gap-4">
-                                    <div class="w-10 h-10 rounded-lg bg-corporate-blue/20 flex items-center justify-center text-corporate-blue group-hover:bg-corporate-blue group-hover:text-white transition-all">
-                                        <i class="fa-solid fa-code text-lg"></i>
-                                    </div>
-                                    <div>
-                                        <h2 class="font-bold text-sm text-white">Custom Web & Apps</h2>
-                                        <p class="text-xs text-slate-400">Fast, Responsive, Secure</p>
-                                    </div>
+                        <!-- Main CCTV photograph -->
+                        <div
+                            class="img-frame relative rounded-3xl overflow-hidden border border-slate-700/60 shadow-2xl bg-gradient-to-br from-slate-800 to-navy-950">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i class="fa-solid fa-video text-6xl text-slate-700"></i>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1000&q=80"
+                                alt="Professional CCTV surveillance camera installed on a commercial building"
+                                class="relative w-full h-[290px] sm:h-[360px] object-cover" loading="eager"
+                                onerror="this.style.display='none'">
+                            <div
+                                class="absolute inset-x-0 bottom-0 p-4 sm:p-5 bg-gradient-to-t from-navy-950 via-navy-950/85 to-transparent">
+                                <div
+                                    class="flex items-center gap-2 text-[11px] font-bold tracking-widest text-brand-orange uppercase">
+                                    <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+                                    24/7 Surveillance
                                 </div>
-                                <span class="text-xs font-semibold text-emerald-400">Active</span>
-                            </div>
-
-                            <!-- Core 2 -->
-                            <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 hover:border-brand-orange transition-all flex items-center justify-between group">
-                                <div class="flex items-center gap-4">
-                                    <div class="w-10 h-10 rounded-lg bg-brand-orange/20 flex items-center justify-center text-brand-orange group-hover:bg-brand-orange group-hover:text-white transition-all">
-                                        <i class="fa-solid fa-chart-line text-lg"></i>
-                                    </div>
-                                    <div>
-                                        <h2 class="font-bold text-sm text-white">Digital Growth & SEO</h2>
-                                        <p class="text-xs text-slate-400">High Lead Conversion</p>
-                                    </div>
-                                </div>
-                                <span class="text-xs font-semibold text-emerald-400">Active</span>
-                            </div>
-
-                            <!-- Core 3 -->
-                            <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 hover:border-corporate-blue transition-all flex items-center justify-between group">
-                                <div class="flex items-center gap-4">
-                                    <div class="w-10 h-10 rounded-lg bg-blue-500/20 flex items-center justify-center text-blue-400 group-hover:bg-blue-500 group-hover:text-white transition-all">
-                                        <i class="fa-solid fa-video text-lg"></i>
-                                    </div>
-                                    <div>
-                                        <h2 class="font-bold text-sm text-white">CCTV & Surveillance</h2>
-                                        <p class="text-xs text-slate-400">24/7 Mobile Access</p>
-                                    </div>
-                                </div>
-                                <span class="text-xs font-semibold text-emerald-400">Protected</span>
-                            </div>
-
-                            <!-- Core 4 -->
-                            <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 hover:border-brand-orange transition-all flex items-center justify-between group">
-                                <div class="flex items-center gap-4">
-                                    <div class="w-10 h-10 rounded-lg bg-emerald-500/20 flex items-center justify-center text-emerald-400 group-hover:bg-emerald-500 group-hover:text-white transition-all">
-                                        <i class="fa-solid fa-screwdriver-wrench text-lg"></i>
-                                    </div>
-                                    <div>
-                                        <h2 class="font-bold text-sm text-white">Computer Maintenance</h2>
-                                        <p class="text-xs text-slate-400">AMC & On-site Support</p>
-                                    </div>
-                                </div>
-                                <span class="text-xs font-semibold text-emerald-400">24/7 AMC</span>
-                            </div>
-                        </div>
-
-                        <!-- Card Bottom Badge -->
-                        <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
-                            <span class="flex items-center gap-2">
-                                <i class="fa-solid fa-shield-halved text-brand-orange"></i> Certified Engineers
-                            </span>
-                            <a href="tel:+919248636887" class="text-blue-400 hover:underline font-semibold">+91 92486 36887</a>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- ABOUT US SECTION -->
-    <section id="about" class="py-20 sm:py-28 bg-white relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-                
-                <!-- Left Visual Image/Badge Stack -->
-                <div class="lg:col-span-5 reveal">
-                    <div class="relative">
-                        <!-- Card background block -->
-                        <div class="w-full h-80 sm:h-96 rounded-3xl bg-gradient-to-tr from-navy-900 to-corporate-darkBlue p-8 text-white flex flex-col justify-between shadow-xl overflow-hidden relative">
-                            <div class="absolute top-0 right-0 -mr-10 -mt-10 w-48 h-48 bg-brand-orange/10 rounded-full blur-2xl"></div>
-                            
-                            <div>
-                                <div class="w-14 h-14 rounded-2xl bg-brand-orange flex items-center justify-center text-2xl shadow-lg mb-6">
-                                    <i class="fa-solid fa-laptop-code text-white"></i>
-                                </div>
-                                <h3 class="font-heading font-extrabold text-2xl sm:text-3xl leading-snug">
-                                    Bridging Technology & Business Performance.
-                                </h3>
-                            </div>
-
-                            <div class="border-t border-slate-700/80 pt-4">
-                                <p class="text-slate-300 text-sm">
-                                    Delivering scalable web platforms, robust hardware defense, digital visibility, and high-definition physical security.
+                                <p class="mt-1.5 text-sm sm:text-base font-bold text-white">
+                                    HD CCTV Installation &amp; Remote Monitoring Setup
                                 </p>
                             </div>
                         </div>
 
-                        <!-- Floating Badge -->
-                        <div class="absolute -bottom-6 -right-4 sm:right-6 bg-white p-5 rounded-2xl shadow-2xl border border-slate-100 flex items-center gap-4 max-w-xs">
-                            <div class="w-12 h-12 rounded-xl bg-corporate-light flex items-center justify-center text-corporate-blue font-extrabold text-xl">
-                                <i class="fa-solid fa-award"></i>
+                        <!-- Inset: monitoring / control display -->
+                        <div
+                            class="hidden sm:block absolute -bottom-8 -left-5 w-48 img-frame rounded-2xl overflow-hidden border-4 border-navy-950 shadow-2xl bg-slate-800">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i class="fa-solid fa-tv text-3xl text-slate-700"></i>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=500&q=80"
+                                alt="CCTV surveillance monitoring and recording system setup"
+                                class="relative w-full h-28 object-cover" loading="lazy"
+                                onerror="this.style.display='none'">
+                        </div>
+
+                        <!-- Floating badge: computer AMC -->
+                        <div
+                            class="absolute -top-4 right-2 sm:-right-4 bg-white text-navy-900 rounded-xl shadow-xl px-4 py-3 flex items-center gap-3">
+                            <div
+                                class="w-9 h-9 rounded-lg bg-orange-50 text-brand-orange flex items-center justify-center">
+                                <i class="fa-solid fa-screwdriver-wrench"></i>
                             </div>
                             <div>
-                                <div class="font-heading font-bold text-navy-900 text-base">Top IT Partner</div>
-                                <div class="text-xs text-slate-500">Trusted by over 500+ businesses across regions.</div>
+                                <div class="text-xs font-extrabold leading-tight">Computer AMC</div>
+                                <div class="text-[11px] text-slate-500 leading-tight">Office IT support</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE SERVICES SECTION -->
+    <section id="services" class="py-20 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+                <div
+                    class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-100 text-brand-orange text-[11px] sm:text-xs font-bold uppercase tracking-widest mb-4">
+                    Our Core Services
+                </div>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-navy-900 tracking-tight">
+                    Our Core Security &amp; IT Infrastructure Services
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg mt-4">
+                    CCTV surveillance and computer maintenance are the two areas we focus on most. We plan, install and
+                    maintain the systems your premises and your office depend on every day.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+
+                <!-- SERVICE 1: CCTV -->
+                <article
+                    class="reveal bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col">
+                    <div
+                        class="img-frame relative h-56 overflow-hidden bg-gradient-to-br from-navy-900 to-corporate-darkBlue">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="fa-solid fa-video text-5xl text-slate-700"></i>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=900&q=80"
+                            alt="HD CCTV security camera installation for commercial premises"
+                            class="relative w-full h-full object-cover" loading="lazy"
+                            onerror="this.style.display='none'">
+                        <span
+                            class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-orange text-white text-[11px] font-bold uppercase tracking-wider shadow-md">
+                            Primary Service
+                        </span>
+                    </div>
+
+                    <div class="p-7 sm:p-8 flex flex-col flex-1">
+                        <div class="flex items-start gap-3 mb-3">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-blue-50 text-corporate-blue flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-video"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-xl sm:text-2xl text-navy-900 leading-snug">
+                                CCTV Surveillance &amp; Security Solutions
+                            </h3>
+                        </div>
+
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Complete camera installation and surveillance setup for offices, showrooms, warehouses,
+                            commercial buildings and homes — including recording hardware, cabling and remote mobile
+                            viewing.
+                        </p>
+
+                        <ul class="mt-6 grid sm:grid-cols-2 gap-x-4 gap-y-2.5 text-sm text-slate-700 flex-1">
+                            <li class="flex items-start gap-2"><i
+                                    class="fa-solid fa-circle-check text-corporate-blue text-[11px] mt-1"></i><span>HD
+                                    CCTV Camera Installation</span></li>
+                            <li class="flex items-start gap-2"><i
+                                    class="fa-solid fa-circle-check text-corporate-blue text-[11px] mt-1"></i><span>IP
+                                    Camera Installation</span></li>
+                            <li class="flex items-start gap-2"><i
+                                    class="fa-solid fa-circle-check text-corporate-blue text-[11px] mt-1"></i><span>Analog
+                                    CCTV Systems</span></li>
+                            <li class="flex items-start gap-2"><i
+                                    class="fa-solid fa-circle-check text-corporate-blue text-[11px] mt-1"></i><span>DVR
+                                    &amp; NVR Installation</span></li>
+                            <li class="flex items-start gap-2"><i
+                                    class="fa-solid fa-circle-check text-corporate-blue text-[11px] mt-1"></i><span>CCTV
+                                    Camera Cabling</span></li>
+                            <li class="flex items-start gap-2"><i
+                                    class="fa-solid fa-circle-check text-corporate-blue text-[11px] mt-1"></i><span>Remote
+                                    Mobile Viewing Setup</span></li>
+                            <li class="flex items-start gap-2"><i
+                                    class="fa-solid fa-circle-check text-corporate-blue text-[11px] mt-1"></i><span>24/7
+                                    Surveillance Solutions</span></li>
+                            <li class="flex items-start gap-2"><i
+                                    class="fa-solid fa-circle-check text-corporate-blue text-[11px] mt-1"></i><span>CCTV
+                                    Maintenance &amp; Troubleshooting</span></li>
+                            <li class="flex items-start gap-2 sm:col-span-2"><i
+                                    class="fa-solid fa-circle-check text-corporate-blue text-[11px] mt-1"></i><span>Biometric
+                                    Attendance &amp; Access Control Systems</span></li>
+                        </ul>
+
+                        <a href="#contact" onclick="preselectService('CCTV &amp; Security Camera Installation')"
+                            class="mt-7 inline-flex items-center justify-center gap-2 w-full py-3.5 rounded-xl bg-gradient-to-r from-corporate-blue to-corporate-royal hover:from-blue-600 hover:to-blue-800 text-white font-bold shadow-md hover:shadow-glow transition-all duration-300">
+                            <span>Get CCTV Installation Quote</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- SERVICE 2: COMPUTER MAINTENANCE & AMC -->
+                <article
+                    class="reveal bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col">
+                    <div
+                        class="img-frame relative h-56 overflow-hidden bg-gradient-to-br from-navy-900 to-corporate-darkBlue">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="fa-solid fa-desktop text-5xl text-slate-700"></i>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=900&q=80"
+                            alt="Technician performing computer maintenance and repair for an office desktop"
+                            class="relative w-full h-full object-cover" loading="lazy"
+                            onerror="this.style.display='none'">
+                        <span
+                            class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-orange text-white text-[11px] font-bold uppercase tracking-wider shadow-md">
+                            Primary Service
+                        </span>
+                    </div>
+
+                    <div class="p-7 sm:p-8 flex flex-col flex-1">
+                        <div class="flex items-start gap-3 mb-3">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-orange-50 text-brand-orange flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-desktop"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-xl sm:text-2xl text-navy-900 leading-snug">
+                                Computer Maintenance &amp; AMC
+                            </h3>
+                        </div>
+
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Scheduled maintenance and on-call support for office desktops, laptops, printers and
+                            networks — with Annual Maintenance Contracts built around your device count and working
+                            hours.
+                        </p>
+
+                        <ul class="mt-6 grid sm:grid-cols-2 gap-x-4 gap-y-2.5 text-sm text-slate-700 flex-1">
+                            <li class="flex items-start gap-2"><i
+                                    class="fa-solid fa-circle-check text-brand-orange text-[11px] mt-1"></i><span>Annual
+                                    Maintenance Contracts for Offices</span></li>
+                            <li class="flex items-start gap-2"><i
+                                    class="fa-solid fa-circle-check text-brand-orange text-[11px] mt-1"></i><span>Desktop
+                                    &amp; Laptop Maintenance</span></li>
+                            <li class="flex items-start gap-2"><i
+                                    class="fa-solid fa-circle-check text-brand-orange text-[11px] mt-1"></i><span>Hardware
+                                    Troubleshooting &amp; Repairs</span></li>
+                            <li class="flex items-start gap-2"><i
+                                    class="fa-solid fa-circle-check text-brand-orange text-[11px] mt-1"></i><span>RAM
+                                    and SSD Upgrades</span></li>
+                            <li class="flex items-start gap-2"><i
+                                    class="fa-solid fa-circle-check text-brand-orange text-[11px] mt-1"></i><span>Operating
+                                    System Installation</span></li>
+                            <li class="flex items-start gap-2"><i
+                                    class="fa-solid fa-circle-check text-brand-orange text-[11px] mt-1"></i><span>Virus
+                                    &amp; Malware Troubleshooting</span></li>
+                            <li class="flex items-start gap-2"><i
+                                    class="fa-solid fa-circle-check text-brand-orange text-[11px] mt-1"></i><span>Printer
+                                    Installation &amp; Support</span></li>
+                            <li class="flex items-start gap-2"><i
+                                    class="fa-solid fa-circle-check text-brand-orange text-[11px] mt-1"></i><span>LAN
+                                    and Wi-Fi Network Maintenance</span></li>
+                            <li class="flex items-start gap-2 sm:col-span-2"><i
+                                    class="fa-solid fa-circle-check text-brand-orange text-[11px] mt-1"></i><span>Regular
+                                    IT Infrastructure Maintenance</span></li>
+                        </ul>
+
+                        <a href="#contact" onclick="preselectService('Computer AMC for Offices')"
+                            class="mt-7 inline-flex items-center justify-center gap-2 w-full py-3.5 rounded-xl bg-gradient-to-r from-brand-orange to-amber-600 hover:from-brand-orangeHover hover:to-amber-700 text-white font-bold shadow-md hover:shadow-glow-orange transition-all duration-300">
+                            <span>Request Computer AMC</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- DEDICATED CCTV SOLUTIONS SECTION -->
+    <section id="cctv" class="py-20 sm:py-24 bg-slate-50 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+                <!-- Visual -->
+                <div class="lg:col-span-5 reveal">
+                    <div class="relative">
+                        <div
+                            class="img-frame relative rounded-3xl overflow-hidden border border-slate-200 shadow-xl bg-gradient-to-br from-navy-900 to-corporate-darkBlue">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i class="fa-solid fa-camera-retro text-6xl text-slate-700"></i>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80"
+                                alt="CCTV surveillance system installation with recording and monitoring equipment"
+                                class="relative w-full h-72 sm:h-96 object-cover" loading="lazy"
+                                onerror="this.style.display='none'">
+                        </div>
+
+                        <div
+                            class="absolute -bottom-6 left-4 right-4 sm:left-6 sm:right-6 bg-white rounded-2xl shadow-xl border border-slate-100 px-5 py-4 flex items-center gap-4">
+                            <div
+                                class="w-11 h-11 rounded-xl bg-corporate-light text-corporate-blue flex items-center justify-center text-lg shrink-0">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div>
+                                <div class="font-heading font-bold text-navy-900 text-sm">Complete CCTV Setup</div>
+                                <div class="text-xs text-slate-500">Cameras, cabling, DVR/NVR &amp; mobile viewing</div>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Right Text Content -->
+                <!-- Content -->
+                <div class="lg:col-span-7 reveal pt-8 lg:pt-0">
+                    <div
+                        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 text-corporate-blue text-[11px] sm:text-xs font-bold uppercase tracking-widest mb-4">
+                        CCTV Solutions
+                    </div>
+
+                    <h2
+                        class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-900 tracking-tight leading-tight">
+                        Professional CCTV Installation for Complete Peace of Mind
+                    </h2>
+
+                    <p class="mt-4 text-slate-600 leading-relaxed">
+                        A surveillance system is only useful when every important area is covered and the recording is
+                        easy to access. Our installation process is planned around your premises, not a standard
+                        package.
+                    </p>
+
+                    <!-- 4 Step Process -->
+                    <div class="mt-8 grid sm:grid-cols-2 gap-5">
+
+                        <div
+                            class="bg-white p-5 rounded-2xl border border-slate-200 hover:border-corporate-blue hover:shadow-md transition-all">
+                            <div class="flex items-center gap-3 mb-2">
+                                <span
+                                    class="w-8 h-8 rounded-lg bg-corporate-blue text-white font-extrabold text-sm flex items-center justify-center">1</span>
+                                <h3 class="font-heading font-bold text-navy-900 text-base">Site Assessment</h3>
+                            </div>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                We understand your premises and security requirements before recommending any equipment.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-white p-5 rounded-2xl border border-slate-200 hover:border-corporate-blue hover:shadow-md transition-all">
+                            <div class="flex items-center gap-3 mb-2">
+                                <span
+                                    class="w-8 h-8 rounded-lg bg-corporate-blue text-white font-extrabold text-sm flex items-center justify-center">2</span>
+                                <h3 class="font-heading font-bold text-navy-900 text-base">Camera Planning</h3>
+                            </div>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                We identify suitable camera locations and coverage requirements for entries, exits and
+                                critical zones.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-white p-5 rounded-2xl border border-slate-200 hover:border-corporate-blue hover:shadow-md transition-all">
+                            <div class="flex items-center gap-3 mb-2">
+                                <span
+                                    class="w-8 h-8 rounded-lg bg-corporate-blue text-white font-extrabold text-sm flex items-center justify-center">3</span>
+                                <h3 class="font-heading font-bold text-navy-900 text-base">Professional Installation
+                                </h3>
+                            </div>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Cameras, cabling and DVR/NVR units are installed and the complete recording system is
+                                configured.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-white p-5 rounded-2xl border border-slate-200 hover:border-corporate-blue hover:shadow-md transition-all">
+                            <div class="flex items-center gap-3 mb-2">
+                                <span
+                                    class="w-8 h-8 rounded-lg bg-brand-orange text-white font-extrabold text-sm flex items-center justify-center">4</span>
+                                <h3 class="font-heading font-bold text-navy-900 text-base">Configuration &amp; Support
+                                </h3>
+                            </div>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                We set up remote viewing on your phone and remain available for maintenance assistance.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="mt-8 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="#contact" onclick="preselectService('CCTV &amp; Security Camera Installation')"
+                            class="w-full sm:w-auto px-7 py-3.5 font-bold text-white bg-gradient-to-r from-corporate-blue to-corporate-royal hover:from-blue-600 hover:to-blue-800 rounded-xl shadow-md hover:shadow-glow transition-all text-center">
+                            Book a CCTV Site Consultation
+                        </a>
+                        <a href="tel:+919248636887"
+                            class="flex items-center gap-3 text-slate-700 hover:text-corporate-blue font-semibold">
+                            <span
+                                class="w-10 h-10 rounded-full bg-white border border-slate-200 flex items-center justify-center text-corporate-blue">
+                                <i class="fa-solid fa-phone"></i>
+                            </span>
+                            <span>+91 92486 36887</span>
+                        </a>
+                    </div>
+
+                    <p class="mt-4 text-xs text-slate-500">
+                        Site consultations are scheduled on request based on location and requirement.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPUTER MAINTENANCE & AMC SECTION -->
+    <section id="amc" class="py-20 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+                <div
+                    class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-100 text-brand-orange text-[11px] sm:text-xs font-bold uppercase tracking-widest mb-4">
+                    Computer AMC
+                </div>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-navy-900 tracking-tight">
+                    Keep Your Business Running with Reliable Computer AMC Services
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg mt-4">
+                    Computer problems interrupt work. A planned maintenance contract keeps desktops, laptops, printers
+                    and office networks in working condition instead of waiting for something to fail.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+                <!-- Highlights -->
+                <div class="lg:col-span-7 reveal order-2 lg:order-1">
+                    <h3 class="font-heading font-bold text-2xl text-navy-900 mb-5">What our maintenance support covers
+                    </h3>
+
+                    <ul class="grid sm:grid-cols-2 gap-4">
+                        <li class="flex items-start gap-3 p-4 bg-slate-50 rounded-xl border border-slate-200">
+                            <i class="fa-solid fa-circle-check text-brand-orange mt-0.5"></i>
+                            <span class="text-sm font-medium text-slate-700">Preventive computer maintenance</span>
+                        </li>
+                        <li class="flex items-start gap-3 p-4 bg-slate-50 rounded-xl border border-slate-200">
+                            <i class="fa-solid fa-circle-check text-brand-orange mt-0.5"></i>
+                            <span class="text-sm font-medium text-slate-700">Regular hardware inspection</span>
+                        </li>
+                        <li class="flex items-start gap-3 p-4 bg-slate-50 rounded-xl border border-slate-200">
+                            <i class="fa-solid fa-circle-check text-brand-orange mt-0.5"></i>
+                            <span class="text-sm font-medium text-slate-700">Troubleshooting and technical
+                                assistance</span>
+                        </li>
+                        <li class="flex items-start gap-3 p-4 bg-slate-50 rounded-xl border border-slate-200">
+                            <i class="fa-solid fa-circle-check text-brand-orange mt-0.5"></i>
+                            <span class="text-sm font-medium text-slate-700">Network and printer support</span>
+                        </li>
+                        <li class="flex items-start gap-3 p-4 bg-slate-50 rounded-xl border border-slate-200">
+                            <i class="fa-solid fa-circle-check text-brand-orange mt-0.5"></i>
+                            <span class="text-sm font-medium text-slate-700">System performance maintenance</span>
+                        </li>
+                        <li class="flex items-start gap-3 p-4 bg-slate-50 rounded-xl border border-slate-200">
+                            <i class="fa-solid fa-circle-check text-brand-orange mt-0.5"></i>
+                            <span class="text-sm font-medium text-slate-700">Office desktop and laptop support</span>
+                        </li>
+                        <li
+                            class="flex items-start gap-3 p-4 bg-slate-50 rounded-xl border border-slate-200 sm:col-span-2">
+                            <i class="fa-solid fa-circle-check text-brand-orange mt-0.5"></i>
+                            <span class="text-sm font-medium text-slate-700">Annual Maintenance Contracts tailored to
+                                your office</span>
+                        </li>
+                    </ul>
+
+                    <a href="#contact" onclick="preselectService('Computer AMC for Offices')"
+                        class="mt-8 inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-gradient-to-r from-brand-orange to-amber-600 hover:from-brand-orangeHover hover:to-amber-700 text-white font-bold shadow-md hover:shadow-glow-orange transition-all">
+                        <span>Discuss Your AMC Requirements</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Visual -->
+                <div class="lg:col-span-5 reveal order-1 lg:order-2">
+                    <div
+                        class="img-frame relative rounded-3xl overflow-hidden border border-slate-200 shadow-xl bg-gradient-to-br from-navy-900 to-corporate-darkBlue">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="fa-solid fa-laptop-medical text-6xl text-slate-700"></i>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=900&q=80"
+                            alt="Computer maintenance engineer repairing an office laptop under an AMC contract"
+                            class="relative w-full h-72 sm:h-96 object-cover" loading="lazy"
+                            onerror="this.style.display='none'">
+                        <div
+                            class="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-navy-950 via-navy-950/85 to-transparent">
+                            <div class="text-[11px] font-bold tracking-widest text-brand-orange uppercase">Annual
+                                Maintenance</div>
+                            <p class="mt-1 text-sm font-bold text-white">Planned servicing for office computers and
+                                networks</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Industry benefits -->
+            <div class="mt-16 reveal">
+                <h3 class="font-heading font-bold text-2xl text-navy-900 text-center mb-8">Maintenance support for the
+                    way your organisation works</h3>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                    <div
+                        class="p-5 bg-slate-50 rounded-2xl border border-slate-200 hover:border-corporate-blue hover:shadow-md transition-all">
+                        <i class="fa-solid fa-building text-corporate-blue text-xl mb-3"></i>
+                        <h4 class="font-bold text-navy-900 text-sm mb-1.5">Corporate Offices</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">Keep workstations, printers and shared network
+                            resources dependable for daily operations.</p>
+                    </div>
+                    <div
+                        class="p-5 bg-slate-50 rounded-2xl border border-slate-200 hover:border-corporate-blue hover:shadow-md transition-all">
+                        <i class="fa-solid fa-graduation-cap text-corporate-blue text-xl mb-3"></i>
+                        <h4 class="font-bold text-navy-900 text-sm mb-1.5">Schools &amp; Institutions</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">Maintain computer labs and administrative
+                            systems with planned maintenance visits.</p>
+                    </div>
+                    <div
+                        class="p-5 bg-slate-50 rounded-2xl border border-slate-200 hover:border-corporate-blue hover:shadow-md transition-all">
+                        <i class="fa-solid fa-hospital text-corporate-blue text-xl mb-3"></i>
+                        <h4 class="font-bold text-navy-900 text-sm mb-1.5">Hospitals &amp; Clinics</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">Support front-desk, records and billing
+                            computers so routine work is not interrupted.</p>
+                    </div>
+                    <div
+                        class="p-5 bg-slate-50 rounded-2xl border border-slate-200 hover:border-corporate-blue hover:shadow-md transition-all">
+                        <i class="fa-solid fa-store text-corporate-blue text-xl mb-3"></i>
+                        <h4 class="font-bold text-navy-900 text-sm mb-1.5">Retail Businesses</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">Keep billing counters, POS terminals and
+                            back-office machines running smoothly.</p>
+                    </div>
+                    <div
+                        class="p-5 bg-slate-50 rounded-2xl border border-slate-200 hover:border-corporate-blue hover:shadow-md transition-all">
+                        <i class="fa-solid fa-briefcase text-corporate-blue text-xl mb-3"></i>
+                        <h4 class="font-bold text-navy-900 text-sm mb-1.5">Small &amp; Medium Businesses</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">Practical AMC coverage that matches your team
+                            size, device count and budget.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- INDUSTRIES WE SERVE -->
+    <section id="industries" class="py-20 sm:py-24 bg-slate-50 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+                <div
+                    class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 text-corporate-blue text-[11px] sm:text-xs font-bold uppercase tracking-widest mb-4">
+                    Industries We Serve
+                </div>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-navy-900 tracking-tight">
+                    Security &amp; IT Support Across Every Type of Premises
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg mt-4">
+                    From a single office floor to a large warehouse, our CCTV and computer maintenance work is planned
+                    around the way each site operates.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
+                <div
+                    class="reveal bg-white p-6 rounded-2xl border border-slate-200 text-center hover:border-corporate-blue hover:shadow-lg transition-all">
+                    <div
+                        class="w-14 h-14 mx-auto rounded-2xl bg-blue-50 text-corporate-blue flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-sm">Corporate Offices</h3>
+                </div>
+                <div
+                    class="reveal bg-white p-6 rounded-2xl border border-slate-200 text-center hover:border-corporate-blue hover:shadow-lg transition-all">
+                    <div
+                        class="w-14 h-14 mx-auto rounded-2xl bg-blue-50 text-corporate-blue flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-school"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-sm">Educational Institutions</h3>
+                </div>
+                <div
+                    class="reveal bg-white p-6 rounded-2xl border border-slate-200 text-center hover:border-corporate-blue hover:shadow-lg transition-all">
+                    <div
+                        class="w-14 h-14 mx-auto rounded-2xl bg-blue-50 text-corporate-blue flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-hospital"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-sm">Hospitals &amp; Clinics</h3>
+                </div>
+                <div
+                    class="reveal bg-white p-6 rounded-2xl border border-slate-200 text-center hover:border-corporate-blue hover:shadow-lg transition-all">
+                    <div
+                        class="w-14 h-14 mx-auto rounded-2xl bg-blue-50 text-corporate-blue flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-store"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-sm">Retail Stores &amp; Showrooms</h3>
+                </div>
+                <div
+                    class="reveal bg-white p-6 rounded-2xl border border-slate-200 text-center hover:border-corporate-blue hover:shadow-lg transition-all">
+                    <div
+                        class="w-14 h-14 mx-auto rounded-2xl bg-orange-50 text-brand-orange flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-warehouse"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-sm">Warehouses</h3>
+                </div>
+                <div
+                    class="reveal bg-white p-6 rounded-2xl border border-slate-200 text-center hover:border-corporate-blue hover:shadow-lg transition-all">
+                    <div
+                        class="w-14 h-14 mx-auto rounded-2xl bg-orange-50 text-brand-orange flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-city"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-sm">Commercial Buildings</h3>
+                </div>
+                <div
+                    class="reveal bg-white p-6 rounded-2xl border border-slate-200 text-center hover:border-corporate-blue hover:shadow-lg transition-all">
+                    <div
+                        class="w-14 h-14 mx-auto rounded-2xl bg-orange-50 text-brand-orange flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-house-chimney"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-sm">Residential Properties</h3>
+                </div>
+                <div
+                    class="reveal bg-white p-6 rounded-2xl border border-slate-200 text-center hover:border-corporate-blue hover:shadow-lg transition-all">
+                    <div
+                        class="w-14 h-14 mx-auto rounded-2xl bg-orange-50 text-brand-orange flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-sm">Small &amp; Medium Businesses</h3>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE QA INFOTECH -->
+    <section id="why-us" class="py-20 sm:py-24 bg-navy-950 text-white relative overflow-hidden">
+        <div class="absolute top-1/2 left-0 w-96 h-96 bg-corporate-blue/10 rounded-full blur-3xl pointer-events-none">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+                <div
+                    class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800 text-brand-orange text-[11px] sm:text-xs font-bold uppercase tracking-widest mb-4 border border-slate-700">
+                    Why QA Infotech
+                </div>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight">
+                    A Single Team for Your Security Systems &amp; Office IT
+                </h2>
+                <p class="text-slate-400 text-base sm:text-lg mt-4">
+                    We handle the installation, the configuration and the ongoing maintenance — so you are not
+                    coordinating between multiple vendors.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+                <div class="glass-card p-6 rounded-2xl hover:border-corporate-blue transition-all reveal">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-corporate-blue/20 text-corporate-blue flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-video"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-white mb-2">Professional CCTV Installation</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Cameras are positioned and installed to cover the areas that matter most on your premises.
+                    </p>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl hover:border-brand-orange transition-all reveal">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-brand-orange/20 text-brand-orange flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-white mb-2">Complete Security System Solutions</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Cameras, DVR/NVR, storage, cabling and remote viewing handled as one complete system.
+                    </p>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl hover:border-corporate-blue transition-all reveal">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-white mb-2">Reliable Computer Maintenance</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Scheduled servicing and troubleshooting for desktops, laptops, printers and office networks.
+                    </p>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl hover:border-brand-orange transition-all reveal">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-white mb-2">Customised AMC Plans</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Maintenance coverage built around your device count, working hours and business needs.
+                    </p>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl hover:border-corporate-blue transition-all reveal">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-user-gear"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-white mb-2">Experienced Technical Support</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Practical, hands-on assistance from a team that works with these systems every day.
+                    </p>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl hover:border-brand-orange transition-all reveal">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-yellow-500/20 text-yellow-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-hand-holding-dollar"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-white mb-2">Transparent Pricing</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Clear quotations for installation and AMC scope before any work begins.
+                    </p>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl hover:border-corporate-blue transition-all reveal">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-white mb-2">Installation &amp; Maintenance Assistance
+                    </h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        One point of contact for installation, configuration and ongoing service requests.
+                    </p>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl hover:border-brand-orange transition-all reveal">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-rose-500/20 text-rose-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-white mb-2">Business-Focused IT Solutions</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Solutions designed around how your office actually works, not a standard package.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECONDARY SERVICES -->
+    <section id="other-services" class="py-20 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="max-w-3xl mb-12 reveal">
+                <div
+                    class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 text-slate-600 text-[11px] sm:text-xs font-bold uppercase tracking-widest mb-4">
+                    Other Services
+                </div>
+                <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-navy-900 tracking-tight">
+                    Additional Digital Services
+                </h2>
+                <p class="text-slate-600 text-base mt-3">
+                    Alongside our CCTV and computer maintenance work, QA Infotech also supports businesses with web
+                    development and digital marketing. These services are available on request and are handled
+                    separately from our security and AMC work.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+
+                <div
+                    class="reveal bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200 hover:border-slate-300 transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div
+                            class="w-11 h-11 rounded-xl bg-blue-50 text-corporate-blue flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-navy-900">Web Development</h3>
+                    </div>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li class="flex items-start gap-2"><i
+                                class="fa-solid fa-circle-check text-slate-400 text-[10px] mt-1.5"></i><span>Corporate
+                                websites and landing pages</span></li>
+                        <li class="flex items-start gap-2"><i
+                                class="fa-solid fa-circle-check text-slate-400 text-[10px] mt-1.5"></i><span>E-commerce
+                                platforms and payment integration</span></li>
+                        <li class="flex items-start gap-2"><i
+                                class="fa-solid fa-circle-check text-slate-400 text-[10px] mt-1.5"></i><span>Mobile
+                                responsiveness and website maintenance</span></li>
+                    </ul>
+                    <a href="#contact" onclick="preselectService('Web Development')"
+                        class="mt-5 inline-flex items-center gap-2 text-sm font-bold text-corporate-blue hover:text-corporate-royal">
+                        <span>Enquire about web development</span>
+                        <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                    </a>
+                </div>
+
+                <div
+                    class="reveal bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200 hover:border-slate-300 transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div
+                            class="w-11 h-11 rounded-xl bg-orange-50 text-brand-orange flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-bullhorn"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-navy-900">Digital Marketing &amp; SEO</h3>
+                    </div>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li class="flex items-start gap-2"><i
+                                class="fa-solid fa-circle-check text-slate-400 text-[10px] mt-1.5"></i><span>Search
+                                engine optimisation and Google ranking</span></li>
+                        <li class="flex items-start gap-2"><i
+                                class="fa-solid fa-circle-check text-slate-400 text-[10px] mt-1.5"></i><span>Google and
+                                Meta advertising campaigns</span></li>
+                        <li class="flex items-start gap-2"><i
+                                class="fa-solid fa-circle-check text-slate-400 text-[10px] mt-1.5"></i><span>Local
+                                business profile optimisation</span></li>
+                    </ul>
+                    <a href="#contact" onclick="preselectService('Digital Marketing')"
+                        class="mt-5 inline-flex items-center gap-2 text-sm font-bold text-brand-orange hover:text-brand-orangeHover">
+                        <span>Enquire about digital marketing</span>
+                        <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section id="about" class="py-20 sm:py-24 bg-slate-50 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
                 <div class="lg:col-span-7 space-y-6 reveal">
-                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 text-corporate-blue text-xs sm:text-sm font-bold uppercase tracking-wider">
+                    <div
+                        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 text-corporate-blue text-[11px] sm:text-xs font-bold uppercase tracking-widest">
                         About QA Infotech
                     </div>
 
                     <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-900 leading-tight">
-                        Your Trusted Partner for Digital Transformation & Infrastructure Reliability.
+                        A Technology Infrastructure Partner for Security and Everyday IT
                     </h2>
 
                     <p class="text-slate-600 leading-relaxed">
-                        At <strong class="text-navy-900">QA Infotech</strong>, we empower modern enterprises, small businesses, and institutions with robust digital solutions and security infrastructure. From designing cutting-edge websites and launching data-driven marketing campaigns to deploying high-definition CCTV security networks and keeping computer hardware in peak condition, we are a single-source technology solution provider.
+                        <strong class="text-navy-900">QA Infotech</strong> works with businesses, institutions and
+                        property owners across Hyderabad on two core areas: <strong class="text-navy-900">CCTV
+                            surveillance and security systems</strong>, and <strong class="text-navy-900">computer
+                            maintenance and Annual Maintenance Contracts</strong>.
                     </p>
 
-                    <!-- 3 Feature Pillars -->
+                    <p class="text-slate-600 leading-relaxed">
+                        Our work starts with understanding the premises — where cameras are needed, how many computers
+                        are in use, and what kind of support the team actually requires. From there we plan the
+                        installation, configure the systems, and stay available for maintenance.
+                    </p>
+
                     <div class="grid sm:grid-cols-3 gap-4 pt-2">
-                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-corporate-blue transition-all">
-                            <div class="text-corporate-blue font-bold text-lg mb-1">
-                                <i class="fa-solid fa-globe mr-2"></i> Web & Digital
+                        <div class="p-4 rounded-xl bg-white border border-slate-200">
+                            <div class="text-corporate-blue font-bold text-base mb-1">
+                                <i class="fa-solid fa-video mr-2"></i>CCTV &amp; Security
                             </div>
-                            <p class="text-xs text-slate-500">High-converting websites and SEO strategies tailored for revenue.</p>
+                            <p class="text-xs text-slate-500">Camera installation, DVR/NVR setup and remote mobile
+                                viewing.</p>
                         </div>
-                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-brand-orange transition-all">
-                            <div class="text-brand-orange font-bold text-lg mb-1">
-                                <i class="fa-solid fa-shield-cat mr-2"></i> CCTV Defense
+                        <div class="p-4 rounded-xl bg-white border border-slate-200">
+                            <div class="text-brand-orange font-bold text-base mb-1">
+                                <i class="fa-solid fa-desktop mr-2"></i>Computer AMC
                             </div>
-                            <p class="text-xs text-slate-500">Complete surveillance camera setups with live mobile viewing access.</p>
+                            <p class="text-xs text-slate-500">Maintenance, repairs and annual contracts for office
+                                systems.</p>
                         </div>
-                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-emerald-600 transition-all">
-                            <div class="text-emerald-600 font-bold text-lg mb-1">
-                                <i class="fa-solid fa-screwdriver mr-2"></i> Hardware AMC
+                        <div class="p-4 rounded-xl bg-white border border-slate-200">
+                            <div class="text-slate-700 font-bold text-base mb-1">
+                                <i class="fa-solid fa-network-wired mr-2"></i>Office IT Support
                             </div>
-                            <p class="text-xs text-slate-500">Proactive computer maintenance, repair, and network troubleshooting.</p>
+                            <p class="text-xs text-slate-500">Network, printer and infrastructure maintenance support.
+                            </p>
                         </div>
                     </div>
 
-                    <div class="pt-4 flex flex-wrap items-center gap-6">
-                        <a href="#contact" class="px-6 py-3 bg-navy-900 hover:bg-navy-800 text-white font-bold rounded-xl shadow-md transition-all">
-                            Partner With Us
+                    <div class="pt-2 flex flex-wrap items-center gap-6">
+                        <a href="#contact"
+                            class="px-6 py-3 bg-navy-900 hover:bg-navy-800 text-white font-bold rounded-xl shadow-md transition-all">
+                            Talk to Our Team
                         </a>
-                        <a href="tel:+919248636887" class="flex items-center gap-3 text-slate-700 hover:text-corporate-blue font-semibold">
-                            <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-corporate-blue">
+                        <a href="tel:+919248636887"
+                            class="flex items-center gap-3 text-slate-700 hover:text-corporate-blue font-semibold">
+                            <span
+                                class="w-10 h-10 rounded-full bg-white border border-slate-200 flex items-center justify-center text-corporate-blue">
                                 <i class="fa-solid fa-phone"></i>
+                            </span>
+                            <span>+91 92486 36887</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 reveal">
+                    <div class="relative">
+                        <div
+                            class="img-frame relative rounded-3xl overflow-hidden border border-slate-200 shadow-xl bg-gradient-to-br from-navy-900 to-corporate-darkBlue">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i class="fa-solid fa-network-wired text-6xl text-slate-700"></i>
                             </div>
-                            <span>Direct Line: +91 92486 36887</span>
-                        </a>
+                            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80"
+                                alt="QA Infotech security and IT infrastructure setup for an office environment"
+                                class="relative w-full h-80 sm:h-[420px] object-cover" loading="lazy"
+                                onerror="this.style.display='none'">
+                        </div>
+                        <div
+                            class="absolute -bottom-6 -right-2 sm:right-6 bg-white p-5 rounded-2xl shadow-2xl border border-slate-100 max-w-[15rem]">
+                            <div class="flex items-center gap-3">
+                                <div
+                                    class="w-11 h-11 rounded-xl bg-corporate-light flex items-center justify-center text-corporate-blue text-lg">
+                                    <i class="fa-solid fa-headset"></i>
+                                </div>
+                                <div>
+                                    <div class="font-heading font-bold text-navy-900 text-sm leading-tight">Installation
+                                        &amp; Support</div>
+                                    <div class="text-[11px] text-slate-500 leading-tight mt-0.5">CCTV &amp; computer
+                                        maintenance</div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -465,504 +1313,269 @@
         </div>
     </section>
 
-    <!-- SERVICES SECTION -->
-    <section id="services" class="py-20 sm:py-28 bg-slate-50 relative">
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-20 sm:py-24 bg-white relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
-            <!-- Section Header -->
-            <div class="text-center max-w-3xl mx-auto mb-12 reveal">
-                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-100 text-brand-orange text-xs sm:text-sm font-bold uppercase tracking-wider mb-4">
-                    Our Core Offerings
-                </div>
-                <h2 class="font-heading font-extrabold text-3xl sm:text-5xl text-navy-900 tracking-tight">
-                    Comprehensive IT, Security & Marketing Solutions
-                </h2>
-                <p class="text-slate-600 text-base sm:text-lg mt-4">
-                    Explore our core services engineered to accelerate business growth, secure physical premises, and keep IT hardware running smoothly.
-                </p>
 
-                <!-- Filter Tabs -->
-                <div class="flex flex-wrap justify-center gap-2 mt-8">
-                    <button class="service-filter-btn px-5 py-2.5 rounded-full font-bold text-sm transition-all bg-corporate-blue text-white shadow-md" data-filter="all">
-                        All Services
-                    </button>
-                    <button class="service-filter-btn px-5 py-2.5 rounded-full font-bold text-sm transition-all bg-white text-slate-600 hover:bg-slate-200 border border-slate-200" data-filter="digital">
-                        Digital & Web
-                    </button>
-                    <button class="service-filter-btn px-5 py-2.5 rounded-full font-bold text-sm transition-all bg-white text-slate-600 hover:bg-slate-200 border border-slate-200" data-filter="hardware">
-                        Security & Hardware
-                    </button>
-                </div>
-            </div>
-
-            <!-- Services Grid (4 Key Offerings) -->
-            <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
-                
-                <!-- Service 1: Web Development -->
-                <div class="service-card bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl border border-slate-200/80 transition-all duration-300 reveal group" data-category="digital">
-                    <div class="flex items-start justify-between mb-6">
-                        <div class="w-16 h-16 rounded-2xl bg-blue-50 text-corporate-blue group-hover:bg-corporate-blue group-hover:text-white flex items-center justify-center text-3xl transition-all duration-300">
-                            <i class="fa-solid fa-code"></i>
-                        </div>
-                        <span class="text-xs font-bold px-3 py-1 bg-slate-100 text-slate-600 rounded-full">Digital</span>
-                    </div>
-
-                    <h3 class="font-heading font-bold text-2xl text-navy-900 group-hover:text-corporate-blue transition-colors mb-3">
-                        Web Development
-                    </h3>
-
-                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
-                        We build custom, modern, ultra-responsive websites and web applications optimized for speed, search engines, and maximum customer conversions.
-                    </p>
-
-                    <ul class="space-y-2.5 mb-8 text-sm text-slate-700">
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-circle-check text-corporate-blue text-xs"></i>
-                            Custom Corporate Websites & Landing Pages
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-circle-check text-corporate-blue text-xs"></i>
-                            E-Commerce Platforms & Payment Integration
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-circle-check text-corporate-blue text-xs"></i>
-                            Full Mobile Responsiveness & UI/UX Redesign
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-circle-check text-corporate-blue text-xs"></i>
-                            Website Maintenance, Speed & Security Patching
-                        </li>
-                    </ul>
-
-                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
-                        <a href="#contact" onclick="preselectService('Web Development')" class="text-sm font-bold text-corporate-blue hover:text-corporate-royal flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-                            <span>Request Web Consultation</span>
-                            <i class="fa-solid fa-arrow-right text-xs"></i>
-                        </a>
-                        <span class="text-xs font-semibold text-slate-400">Custom Scope</span>
-                    </div>
-                </div>
-
-                <!-- Service 2: Digital Marketing -->
-                <div class="service-card bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl border border-slate-200/80 transition-all duration-300 reveal group" data-category="digital">
-                    <div class="flex items-start justify-between mb-6">
-                        <div class="w-16 h-16 rounded-2xl bg-orange-50 text-brand-orange group-hover:bg-brand-orange group-hover:text-white flex items-center justify-center text-3xl transition-all duration-300">
-                            <i class="fa-solid fa-bullhorn"></i>
-                        </div>
-                        <span class="text-xs font-bold px-3 py-1 bg-slate-100 text-slate-600 rounded-full">Digital</span>
-                    </div>
-
-                    <h3 class="font-heading font-bold text-2xl text-navy-900 group-hover:text-brand-orange transition-colors mb-3">
-                        Digital Marketing
-                    </h3>
-
-                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
-                        Expand your business reach, attract high-intent leads, and grow revenue through tailored digital marketing strategies and targeted campaigns.
-                    </p>
-
-                    <ul class="space-y-2.5 mb-8 text-sm text-slate-700">
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-circle-check text-brand-orange text-xs"></i>
-                            Search Engine Optimization (SEO) & Google Ranking
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-circle-check text-brand-orange text-xs"></i>
-                            Google Search, Display & Meta Ad Campaigns
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-circle-check text-brand-orange text-xs"></i>
-                            Social Media Marketing (SMM) & Content Strategy
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-circle-check text-brand-orange text-xs"></i>
-                            Local Business Profile Optimization & Lead Generation
-                        </li>
-                    </ul>
-
-                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
-                        <a href="#contact" onclick="preselectService('Digital Marketing')" class="text-sm font-bold text-brand-orange hover:text-brand-orangeHover flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-                            <span>Request Marketing Strategy</span>
-                            <i class="fa-solid fa-arrow-right text-xs"></i>
-                        </a>
-                        <span class="text-xs font-semibold text-slate-400">ROI-Focused</span>
-                    </div>
-                </div>
-
-                <!-- Service 3: CCTV Solutions -->
-                <div class="service-card bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl border border-slate-200/80 transition-all duration-300 reveal group" data-category="hardware">
-                    <div class="flex items-start justify-between mb-6">
-                        <div class="w-16 h-16 rounded-2xl bg-blue-50 text-corporate-blue group-hover:bg-corporate-blue group-hover:text-white flex items-center justify-center text-3xl transition-all duration-300">
-                            <i class="fa-solid fa-video"></i>
-                        </div>
-                        <span class="text-xs font-bold px-3 py-1 bg-slate-100 text-slate-600 rounded-full">Security</span>
-                    </div>
-
-                    <h3 class="font-heading font-bold text-2xl text-navy-900 group-hover:text-corporate-blue transition-colors mb-3">
-                        CCTV & Security Solutions
-                    </h3>
-
-                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
-                        Safeguard offices, retail outlets, warehouses, and homes with high-definition IP camera installation and 24/7 remote mobile surveillance setup.
-                    </p>
-
-                    <ul class="space-y-2.5 mb-8 text-sm text-slate-700">
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-circle-check text-corporate-blue text-xs"></i>
-                            HD IP & Analog CCTV Camera Setup & Cabling
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-circle-check text-corporate-blue text-xs"></i>
-                            DVR / NVR Configuration & Storage Setup
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-circle-check text-corporate-blue text-xs"></i>
-                            Remote Mobile Viewing & Live Smartphone Alerting
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-circle-check text-corporate-blue text-xs"></i>
-                            Biometric Attendance & Access Control Systems
-                        </li>
-                    </ul>
-
-                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
-                        <a href="#contact" onclick="preselectService('CCTV Solutions')" class="text-sm font-bold text-corporate-blue hover:text-corporate-royal flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-                            <span>Request Security Quote</span>
-                            <i class="fa-solid fa-arrow-right text-xs"></i>
-                        </a>
-                        <span class="text-xs font-semibold text-slate-400">On-site Audit</span>
-                    </div>
-                </div>
-
-                <!-- Service 4: Computer Maintenance -->
-                <div class="service-card bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl border border-slate-200/80 transition-all duration-300 reveal group" data-category="hardware">
-                    <div class="flex items-start justify-between mb-6">
-                        <div class="w-16 h-16 rounded-2xl bg-orange-50 text-brand-orange group-hover:bg-brand-orange group-hover:text-white flex items-center justify-center text-3xl transition-all duration-300">
-                            <i class="fa-solid fa-desktop"></i>
-                        </div>
-                        <span class="text-xs font-bold px-3 py-1 bg-slate-100 text-slate-600 rounded-full">Hardware & AMC</span>
-                    </div>
-
-                    <h3 class="font-heading font-bold text-2xl text-navy-900 group-hover:text-brand-orange transition-colors mb-3">
-                        Computer Maintenance & AMC
-                    </h3>
-
-                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
-                        Eliminate hardware downtime with comprehensive Annual Maintenance Contracts (AMC), desktop repair, OS troubleshooting, and network setup.
-                    </p>
-
-                    <ul class="space-y-2.5 mb-8 text-sm text-slate-700">
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-circle-check text-brand-orange text-xs"></i>
-                            Annual Maintenance Contracts (AMC) for Corporate Offices
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-circle-check text-brand-orange text-xs"></i>
-                            Desktop & Laptop Hardware Repair & RAM/SSD Upgrades
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-circle-check text-brand-orange text-xs"></i>
-                            OS Installation, Virus/Malware Removal & Data Recovery
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <i class="fa-solid fa-circle-check text-brand-orange text-xs"></i>
-                            LAN / Wi-Fi Router Networking & Printer Integration
-                        </li>
-                    </ul>
-
-                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
-                        <a href="#contact" onclick="preselectService('Computer Maintenance')" class="text-sm font-bold text-brand-orange hover:text-brand-orangeHover flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-                            <span>Request AMC / Repair</span>
-                            <i class="fa-solid fa-arrow-right text-xs"></i>
-                        </a>
-                        <span class="text-xs font-semibold text-slate-400">On-Call Support</span>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- WHY CHOOSE US SECTION -->
-    <section id="why-us" class="py-20 sm:py-28 bg-navy-950 text-white relative overflow-hidden">
-        <div class="absolute top-1/2 left-0 w-96 h-96 bg-corporate-blue/10 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            
-            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
-                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800 text-brand-orange text-xs sm:text-sm font-bold uppercase tracking-wider mb-4 border border-slate-700">
-                    Why QA Infotech
-                </div>
-                <h2 class="font-heading font-extrabold text-3xl sm:text-5xl tracking-tight">
-                    Engineered for Reliability, Built for Enterprise Trust.
-                </h2>
-                <p class="text-slate-400 text-base sm:text-lg mt-4">
-                    We combine technical expertise, swift response times, and transparent pricing to ensure your IT and security systems stay ahead.
-                </p>
-            </div>
-
-            <!-- 6 Key Features Grid -->
-            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                
-                <div class="glass-card p-6 rounded-2xl hover:border-corporate-blue transition-all reveal">
-                    <div class="w-12 h-12 rounded-xl bg-corporate-blue/20 text-corporate-blue flex items-center justify-center text-xl mb-4">
-                        <i class="fa-solid fa-user-gear"></i>
-                    </div>
-                    <h3 class="font-heading font-bold text-xl text-white mb-2">Certified Tech Experts</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Engineers with years of hands-on experience across software development, digital marketing, security hardware, and system maintenance.
-                    </p>
-                </div>
-
-                <div class="glass-card p-6 rounded-2xl hover:border-brand-orange transition-all reveal">
-                    <div class="w-12 h-12 rounded-xl bg-brand-orange/20 text-brand-orange flex items-center justify-center text-xl mb-4">
-                        <i class="fa-solid fa-clock-rotate-left"></i>
-                    </div>
-                    <h3 class="font-heading font-bold text-xl text-white mb-2">Rapid Support</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Quick response times for on-site troubleshooting and remote assistance, minimizing operational downtime for your business.
-                    </p>
-                </div>
-
-                <div class="glass-card p-6 rounded-2xl hover:border-corporate-blue transition-all reveal">
-                    <div class="w-12 h-12 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center text-xl mb-4">
-                        <i class="fa-solid fa-hand-holding-dollar"></i>
-                    </div>
-                    <h3 class="font-heading font-bold text-xl text-white mb-2">Transparent Pricing</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        No hidden charges or unexpected bills. Clear estimations for projects, AMC contracts, and security camera installations.
-                    </p>
-                </div>
-
-                <div class="glass-card p-6 rounded-2xl hover:border-brand-orange transition-all reveal">
-                    <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl mb-4">
-                        <i class="fa-solid fa-sliders"></i>
-                    </div>
-                    <h3 class="font-heading font-bold text-xl text-white mb-2">Tailored Solutions</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Whether you are a startup needing a modern site or an established enterprise requiring CCTV & computer AMC, we customize to your scale.
-                    </p>
-                </div>
-
-                <div class="glass-card p-6 rounded-2xl hover:border-corporate-blue transition-all reveal">
-                    <div class="w-12 h-12 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center text-xl mb-4">
-                        <i class="fa-solid fa-shield-halved"></i>
-                    </div>
-                    <h3 class="font-heading font-bold text-xl text-white mb-2">End-to-End Reliability</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        From initial consultation to installation and ongoing maintenance, QA Infotech manages the full lifecycle of your tech assets.
-                    </p>
-                </div>
-
-                <div class="glass-card p-6 rounded-2xl hover:border-brand-orange transition-all reveal">
-                    <div class="w-12 h-12 rounded-xl bg-yellow-500/20 text-yellow-400 flex items-center justify-center text-xl mb-4">
-                        <i class="fa-solid fa-headset"></i>
-                    </div>
-                    <h3 class="font-heading font-bold text-xl text-white mb-2">Dedicated Helpdesk</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Friendly, responsive customer helpdesk available via phone call, email, or direct WhatsApp support for immediate inquiries.
-                    </p>
-                </div>
-
-            </div>
-
-            <!-- Counter Bar -->
-            <div class="mt-16 p-8 rounded-3xl bg-gradient-to-r from-corporate-darkBlue to-navy-900 border border-slate-800 grid grid-cols-2 md:grid-cols-4 gap-8 text-center reveal" id="stats-counter-bar">
-                <div>
-                    <div class="font-heading font-extrabold text-3xl sm:text-4xl text-white stat-number" data-target="500">0</div>
-                    <div class="text-xs sm:text-sm text-slate-400 mt-1">Completed Projects</div>
-                </div>
-                <div>
-                    <div class="font-heading font-extrabold text-3xl sm:text-4xl text-brand-orange stat-number" data-target="15">0</div>
-                    <div class="text-xs sm:text-sm text-slate-400 mt-1">Tech Specialists</div>
-                </div>
-                <div>
-                    <div class="font-heading font-extrabold text-3xl sm:text-4xl text-blue-400 stat-number" data-target="99">0</div>
-                    <div class="text-xs sm:text-sm text-slate-400 mt-1">% Satisfaction Rate</div>
-                </div>
-                <div>
-                    <div class="font-heading font-extrabold text-3xl sm:text-4xl text-emerald-400 stat-number" data-target="24">0</div>
-                    <div class="text-xs sm:text-sm text-slate-400 mt-1">/ 7 Support Coverage</div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- CONTACT US SECTION -->
-    <section id="contact" class="py-20 sm:py-28 bg-white relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
-            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
-                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 text-corporate-blue text-xs sm:text-sm font-bold uppercase tracking-wider mb-4">
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+                <div
+                    class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 text-corporate-blue text-[11px] sm:text-xs font-bold uppercase tracking-widest mb-4">
                     Get In Touch
                 </div>
-                <h2 class="font-heading font-extrabold text-3xl sm:text-5xl text-navy-900 tracking-tight">
-                    Let’s Build & Secure Your IT Infrastructure
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-navy-900 tracking-tight">
+                    Looking for CCTV Installation or Reliable Computer Maintenance?
                 </h2>
                 <p class="text-slate-600 text-base sm:text-lg mt-4">
-                    Have a project in mind or need computer repair or CCTV installation? Speak directly with our technical team today.
+                    Talk to QA Infotech about your security requirements, CCTV installation, computer repairs, or annual
+                    maintenance needs.
                 </p>
             </div>
 
-            <div class="grid lg:grid-cols-12 gap-12 items-start">
-                
-                <!-- Left Side Contact Info -->
-                <div class="lg:col-span-5 space-y-6 reveal">
-                    
-                    <div class="bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-200/80 space-y-6">
-                        <h3 class="font-heading font-bold text-2xl text-navy-900">
-                            Contact Details
-                        </h3>
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
 
-                        <!-- Phone Card -->
-                        <a href="tel:+919248636887" class="flex items-start gap-4 p-4 rounded-2xl bg-white border border-slate-200/80 hover:border-corporate-blue hover:shadow-md transition-all group">
-                            <div class="w-12 h-12 rounded-xl bg-blue-50 text-corporate-blue flex items-center justify-center text-xl shrink-0 group-hover:bg-corporate-blue group-hover:text-white transition-all">
+                <!-- LEFT: CONTACT DETAILS -->
+                <div class="lg:col-span-5 space-y-6 reveal">
+
+                    <div class="bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-200 space-y-5">
+                        <h3 class="font-heading font-bold text-xl text-navy-900">Contact Details</h3>
+
+                        <a href="tel:+919248636887"
+                            class="flex items-start gap-4 p-4 rounded-2xl bg-white border border-slate-200 hover:border-corporate-blue hover:shadow-md transition-all group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-blue-50 text-corporate-blue flex items-center justify-center text-xl shrink-0 group-hover:bg-corporate-blue group-hover:text-white transition-all">
                                 <i class="fa-solid fa-phone"></i>
                             </div>
                             <div>
-                                <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Company Call Line</div>
-                                <div class="text-lg font-extrabold text-navy-900 group-hover:text-corporate-blue transition-colors">+91 92486 36887</div>
+                                <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Call Us
+                                </div>
+                                <div
+                                    class="text-lg font-extrabold text-navy-900 group-hover:text-corporate-blue transition-colors">
+                                    +91 92486 36887</div>
                                 <div class="text-xs text-emerald-600 font-medium">Click to dial directly</div>
                             </div>
                         </a>
 
-                        <!-- WhatsApp Direct Card -->
-                        <a href="https://wa.me/919248636887?text=Hello%20QA%20Infotech%2C%20I%20would%20like%20to%20inquire%20about%20your%20IT%20services." target="_blank" rel="noopener noreferrer" class="flex items-start gap-4 p-4 rounded-2xl bg-white border border-slate-200/80 hover:border-emerald-500 hover:shadow-md transition-all group">
-                            <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl shrink-0 group-hover:bg-emerald-600 group-hover:text-white transition-all">
+                        <a href="https://wa.me/919248636887?text=Hello%20QA%20Infotech%2C%20I%20would%20like%20to%20enquire%20about%20CCTV%20installation%20and%20computer%20AMC%20services."
+                            target="_blank" rel="noopener noreferrer"
+                            class="flex items-start gap-4 p-4 rounded-2xl bg-white border border-slate-200 hover:border-emerald-500 hover:shadow-md transition-all group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl shrink-0 group-hover:bg-emerald-600 group-hover:text-white transition-all">
                                 <i class="fa-brands fa-whatsapp"></i>
                             </div>
                             <div>
-                                <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">WhatsApp Consultation</div>
-                                <div class="text-base font-bold text-navy-900 group-hover:text-emerald-600 transition-colors">+91 92486 36887</div>
-                                <div class="text-xs text-slate-500">Instant chat & fast quotes</div>
+                                <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">WhatsApp
+                                </div>
+                                <div
+                                    class="text-base font-bold text-navy-900 group-hover:text-emerald-600 transition-colors">
+                                    +91 92486 36887</div>
+                                <div class="text-xs text-slate-500">Send photos or requirement details</div>
                             </div>
                         </a>
 
-                        <!-- Email Card -->
-                        <a href="mailto:info@qainfotech.in" class="flex items-start gap-4 p-4 rounded-2xl bg-white border border-slate-200/80 hover:border-brand-orange hover:shadow-md transition-all group">
-                            <div class="w-12 h-12 rounded-xl bg-orange-50 text-brand-orange flex items-center justify-center text-xl shrink-0 group-hover:bg-brand-orange group-hover:text-white transition-all">
+                        <a href="mailto:info@qainfotech.in"
+                            class="flex items-start gap-4 p-4 rounded-2xl bg-white border border-slate-200 hover:border-brand-orange hover:shadow-md transition-all group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-orange-50 text-brand-orange flex items-center justify-center text-xl shrink-0 group-hover:bg-brand-orange group-hover:text-white transition-all">
                                 <i class="fa-solid fa-envelope"></i>
                             </div>
                             <div>
-                                <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Email Inquiry</div>
-                                <div class="text-base font-bold text-navy-900 group-hover:text-brand-orange transition-colors">info@qainfotech.in</div>
-                                <div class="text-xs text-slate-500">Send us detailed specifications</div>
+                                <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Email
+                                </div>
+                                <div
+                                    class="text-base font-bold text-navy-900 group-hover:text-brand-orange transition-colors">
+                                    info@qainfotech.in</div>
+                                <div class="text-xs text-slate-500">Share specifications and site details</div>
                             </div>
                         </a>
 
-                        <!-- Business Hours Card -->
-                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-white border border-slate-200/80">
-                            <div class="w-12 h-12 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center text-xl shrink-0">
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-white border border-slate-200">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center text-xl shrink-0">
                                 <i class="fa-solid fa-clock"></i>
                             </div>
                             <div>
-                                <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Working Hours</div>
+                                <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Working
+                                    Hours</div>
                                 <div class="text-sm font-bold text-navy-900">Monday – Saturday</div>
                                 <div class="text-xs text-slate-500">9:00 AM – 8:00 PM (IST)</div>
                             </div>
                         </div>
-
                     </div>
 
-                    <!-- Direct WhatsApp Quick CTA Card -->
-                    <div class="p-6 rounded-3xl bg-gradient-to-r from-emerald-600 to-teal-700 text-white shadow-xl flex items-center justify-between">
+                    <div
+                        class="p-6 rounded-3xl bg-gradient-to-r from-emerald-600 to-teal-700 text-white shadow-xl flex items-center justify-between gap-4">
                         <div>
-                            <h4 class="font-bold text-lg">Need Immediate Assistance?</h4>
-                            <p class="text-xs text-emerald-100 mt-1">Connect on WhatsApp for real-time response.</p>
+                            <h4 class="font-bold text-base sm:text-lg">Need a quick answer?</h4>
+                            <p class="text-xs text-emerald-100 mt-1">Send your CCTV or AMC requirement on WhatsApp.</p>
                         </div>
-                        <a href="https://wa.me/919248636887?text=Hello%20QA%20Infotech%2C%20I%20need%20urgent%20IT%20support." target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 bg-white text-emerald-700 font-extrabold rounded-xl text-xs hover:bg-slate-100 transition-all shrink-0">
+                        <a href="https://wa.me/919248636887?text=Hello%20QA%20Infotech%2C%20I%20would%20like%20to%20enquire%20about%20CCTV%20installation%20and%20computer%20AMC%20services."
+                            target="_blank" rel="noopener noreferrer"
+                            class="px-4 py-2.5 bg-white text-emerald-700 font-extrabold rounded-xl text-xs hover:bg-slate-100 transition-all shrink-0">
                             Chat Now
                         </a>
                     </div>
 
                 </div>
 
-                <!-- Right Side Contact Form -->
+                <!-- RIGHT: ENQUIRY FORM -->
                 <div class="lg:col-span-7 reveal">
-                    <div class="bg-white p-8 sm:p-10 rounded-3xl border border-slate-200/80 shadow-xl relative">
-                        
-                        <h3 class="font-heading font-bold text-2xl text-navy-900 mb-2">
-                            Send Us a Message
-                        </h3>
+                    <div class="bg-white p-6 sm:p-9 rounded-3xl border border-slate-200 shadow-xl">
+
+                        <h3 class="font-heading font-bold text-2xl text-navy-900 mb-2">Send Your Enquiry</h3>
                         <p class="text-slate-500 text-sm mb-6">
-                            Fill in your information below and our technical manager will reach out within 2 hours.
+                            Share a few details about your premises and requirement so our team can respond with the
+                            right information.
                         </p>
 
-                        <!-- Toast Alert Notification -->
-                        <div id="form-toast" class="hidden mb-6 p-4 rounded-xl text-sm font-medium transition-all"></div>
+                        <div id="form-toast" class="hidden mb-6 p-4 rounded-xl text-sm font-medium transition-all">
+                        </div>
 
-                        <form id="qa-contact-form" class="space-y-5">
-                            
+                        <form id="qa-contact-form" class="space-y-5" novalidate>
+
                             <div class="grid sm:grid-cols-2 gap-5">
-                                <!-- Full Name -->
                                 <div>
-                                    <label for="fullName" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
-                                        Full Name *
-                                    </label>
+                                    <label for="fullName"
+                                        class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Full
+                                        Name *</label>
                                     <div class="relative">
                                         <i class="fa-solid fa-user absolute left-4 top-3.5 text-slate-400 text-sm"></i>
-                                        <input type="text" id="fullName" required placeholder="John Doe" class="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-corporate-blue focus:ring-2 focus:ring-blue-100 transition-all text-sm">
+                                        <input type="text" id="fullName" name="fullName" required
+                                            placeholder="Your name"
+                                            class="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-corporate-blue focus:ring-2 focus:ring-blue-100 transition-all text-sm">
                                     </div>
                                 </div>
 
-                                <!-- Phone Number -->
                                 <div>
-                                    <label for="phoneNumber" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
-                                        Phone Number *
-                                    </label>
+                                    <label for="phoneNumber"
+                                        class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Phone
+                                        Number *</label>
                                     <div class="relative">
                                         <i class="fa-solid fa-phone absolute left-4 top-3.5 text-slate-400 text-sm"></i>
-                                        <input type="tel" id="phoneNumber" required placeholder="+91 98765 43210" class="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-corporate-blue focus:ring-2 focus:ring-blue-100 transition-all text-sm">
+                                        <input type="tel" id="phoneNumber" name="phoneNumber" required
+                                            placeholder="+91 98765 43210"
+                                            class="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-corporate-blue focus:ring-2 focus:ring-blue-100 transition-all text-sm">
                                     </div>
                                 </div>
                             </div>
 
                             <div class="grid sm:grid-cols-2 gap-5">
-                                <!-- Email Address -->
                                 <div>
-                                    <label for="emailAddress" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
-                                        Email Address *
-                                    </label>
+                                    <label for="emailAddress"
+                                        class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Email
+                                        Address *</label>
                                     <div class="relative">
-                                        <i class="fa-solid fa-envelope absolute left-4 top-3.5 text-slate-400 text-sm"></i>
-                                        <input type="email" id="emailAddress" required placeholder="john@company.com" class="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-corporate-blue focus:ring-2 focus:ring-blue-100 transition-all text-sm">
+                                        <i
+                                            class="fa-solid fa-envelope absolute left-4 top-3.5 text-slate-400 text-sm"></i>
+                                        <input type="email" id="emailAddress" name="emailAddress" required
+                                            placeholder="you@company.com"
+                                            class="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-corporate-blue focus:ring-2 focus:ring-blue-100 transition-all text-sm">
                                     </div>
                                 </div>
 
-                                <!-- Service Select Dropdown -->
                                 <div>
-                                    <label for="serviceSelect" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
-                                        Service Required *
-                                    </label>
+                                    <label for="serviceSelect"
+                                        class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Service
+                                        Required *</label>
                                     <div class="relative">
-                                        <i class="fa-solid fa-layer-group absolute left-4 top-3.5 text-slate-400 text-sm"></i>
-                                        <select id="serviceSelect" required class="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-corporate-blue focus:ring-2 focus:ring-blue-100 transition-all text-sm bg-white text-slate-700">
-                                            <option value="" disabled selected>Choose Service</option>
+                                        <i
+                                            class="fa-solid fa-layer-group absolute left-4 top-3.5 text-slate-400 text-sm"></i>
+                                        <select id="serviceSelect" name="serviceSelect" required
+                                            class="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-corporate-blue focus:ring-2 focus:ring-blue-100 transition-all text-sm bg-white text-slate-700">
+                                            <option value="" disabled selected>Choose a service</option>
+                                            <option value="CCTV &amp; Security Camera Installation">CCTV &amp; Security
+                                                Camera Installation</option>
+                                            <option value="CCTV Maintenance &amp; Troubleshooting">CCTV Maintenance
+                                                &amp; Troubleshooting</option>
+                                            <option value="Computer Maintenance &amp; Repair">Computer Maintenance &amp;
+                                                Repair</option>
+                                            <option value="Computer AMC for Offices">Computer AMC for Offices</option>
+                                            <option value="Network &amp; IT Infrastructure Support">Network &amp; IT
+                                                Infrastructure Support</option>
                                             <option value="Web Development">Web Development</option>
-                                            <option value="Digital Marketing">Digital Marketing & SEO</option>
-                                            <option value="CCTV Solutions">CCTV & Security Solutions</option>
-                                            <option value="Computer Maintenance">Computer Maintenance & AMC</option>
-                                            <option value="Other IT Solution">Other IT Solution</option>
+                                            <option value="Digital Marketing">Digital Marketing</option>
+                                            <option value="Other IT Services">Other IT Services</option>
                                         </select>
                                     </div>
                                 </div>
                             </div>
 
-                            <!-- Project Details Textarea -->
-                            <div>
-                                <label for="projectDetails" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
-                                    Project / Requirement Details
-                                </label>
-                                <textarea id="projectDetails" rows="4" placeholder="Describe your requirement, website scope, CCTV camera count, or computer hardware issue..." class="w-full p-4 rounded-xl border border-slate-200 focus:outline-none focus:border-corporate-blue focus:ring-2 focus:ring-blue-100 transition-all text-sm"></textarea>
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="propertyType"
+                                        class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Property
+                                        / Business Type</label>
+                                    <div class="relative">
+                                        <i
+                                            class="fa-solid fa-building absolute left-4 top-3.5 text-slate-400 text-sm"></i>
+                                        <select id="propertyType" name="propertyType"
+                                            class="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-corporate-blue focus:ring-2 focus:ring-blue-100 transition-all text-sm bg-white text-slate-700">
+                                            <option value="" selected>Select type</option>
+                                            <option value="Corporate Office">Corporate Office</option>
+                                            <option value="Retail Store / Showroom">Retail Store / Showroom</option>
+                                            <option value="Warehouse">Warehouse</option>
+                                            <option value="Hospital / Clinic">Hospital / Clinic</option>
+                                            <option value="School / College">School / College</option>
+                                            <option value="Commercial Building">Commercial Building</option>
+                                            <option value="Residential Property">Residential Property</option>
+                                            <option value="Other">Other</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="cameraCount"
+                                        class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Number
+                                        of CCTV Cameras Required</label>
+                                    <div class="relative">
+                                        <i class="fa-solid fa-video absolute left-4 top-3.5 text-slate-400 text-sm"></i>
+                                        <select id="cameraCount" name="cameraCount"
+                                            class="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-corporate-blue focus:ring-2 focus:ring-blue-100 transition-all text-sm bg-white text-slate-700">
+                                            <option value="" selected>Not applicable / not sure</option>
+                                            <option value="1 - 4 cameras">1 – 4 cameras</option>
+                                            <option value="5 - 8 cameras">5 – 8 cameras</option>
+                                            <option value="9 - 16 cameras">9 – 16 cameras</option>
+                                            <option value="17 - 32 cameras">17 – 32 cameras</option>
+                                            <option value="More than 32 cameras">More than 32 cameras</option>
+                                        </select>
+                                    </div>
+                                </div>
                             </div>
 
-                            <!-- Dual Action Submit Buttons -->
+                            <div>
+                                <label for="computerCount"
+                                    class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Number
+                                    of Computers Requiring Maintenance</label>
+                                <div class="relative">
+                                    <i class="fa-solid fa-desktop absolute left-4 top-3.5 text-slate-400 text-sm"></i>
+                                    <select id="computerCount" name="computerCount"
+                                        class="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-corporate-blue focus:ring-2 focus:ring-blue-100 transition-all text-sm bg-white text-slate-700">
+                                        <option value="" selected>Not applicable / not sure</option>
+                                        <option value="1 - 5 computers">1 – 5 computers</option>
+                                        <option value="6 - 15 computers">6 – 15 computers</option>
+                                        <option value="16 - 30 computers">16 – 30 computers</option>
+                                        <option value="More than 30 computers">More than 30 computers</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="projectDetails"
+                                    class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Specific
+                                    Service Requirements</label>
+                                <textarea id="projectDetails" name="projectDetails" rows="4"
+                                    placeholder="Tell us about your site, the areas you want covered, the number of devices, or the issue you are facing..."
+                                    class="w-full p-4 rounded-xl border border-slate-200 focus:outline-none focus:border-corporate-blue focus:ring-2 focus:ring-blue-100 transition-all text-sm"></textarea>
+                            </div>
+
                             <div class="flex flex-col sm:flex-row items-center gap-4 pt-2">
-                                <button type="submit" class="w-full sm:w-1/2 py-3.5 px-6 bg-gradient-to-r from-corporate-blue to-corporate-royal hover:from-blue-600 hover:to-blue-800 text-white font-bold rounded-xl shadow-md hover:shadow-glow transition-all flex items-center justify-center gap-2">
+                                <button type="submit"
+                                    class="w-full sm:w-1/2 py-3.5 px-6 bg-gradient-to-r from-corporate-blue to-corporate-royal hover:from-blue-600 hover:to-blue-800 text-white font-bold rounded-xl shadow-md hover:shadow-glow transition-all flex items-center justify-center gap-2">
                                     <i class="fa-solid fa-paper-plane"></i>
-                                    <span>Submit Request</span>
+                                    <span>Submit Enquiry</span>
                                 </button>
-                                
-                                <button type="button" id="send-whatsapp-btn" class="w-full sm:w-1/2 py-3.5 px-6 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
+
+                                <button type="button" id="send-whatsapp-btn"
+                                    class="w-full sm:w-1/2 py-3.5 px-6 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
                                     <i class="fa-brands fa-whatsapp text-lg"></i>
                                     <span>Send via WhatsApp</span>
                                 </button>
@@ -984,101 +1597,125 @@
     <footer class="bg-navy-950 text-slate-300 pt-16 pb-8 border-t border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
-                
-                <!-- Col 1: Brand Info (4 cols) -->
+
+                <!-- Brand -->
                 <div class="lg:col-span-4 space-y-4">
                     <a href="#home" class="inline-block group focus:outline-none" aria-label="QA Infotech Footer Logo">
-                        <svg class="h-12 w-auto transition-transform duration-300 group-hover:scale-[1.02]" viewBox="0 0 430 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <svg class="h-12 w-auto transition-transform duration-300 group-hover:scale-[1.02]"
+                            viewBox="0 0 430 115" fill="none" xmlns="http://www.w3.org/2000/svg" role="img"
+                            aria-label="QA Infotech logo">
                             <defs>
-                                <linearGradient id="qaBlueGradDark" x1="25" y1="30" x2="145" y2="95" gradientUnits="userSpaceOnUse">
-                                    <stop offset="0%" stop-color="#3B82F6"/>
-                                    <stop offset="100%" stop-color="#1D4ED8"/>
+                                <linearGradient id="qaBlueGradDark" x1="25" y1="30" x2="145" y2="95"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#3B82F6" />
+                                    <stop offset="100%" stop-color="#1D4ED8" />
                                 </linearGradient>
-                                <linearGradient id="textBlueGradDark" x1="175" y1="25" x2="415" y2="75" gradientUnits="userSpaceOnUse">
-                                    <stop offset="0%" stop-color="#60A5FA"/>
-                                    <stop offset="100%" stop-color="#2563EB"/>
+                                <linearGradient id="textBlueGradDark" x1="175" y1="25" x2="415" y2="75"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#60A5FA" />
+                                    <stop offset="100%" stop-color="#2563EB" />
                                 </linearGradient>
-                                <linearGradient id="swooshOrangeGradDark" x1="15" y1="95" x2="165" y2="20" gradientUnits="userSpaceOnUse">
-                                    <stop offset="0%" stop-color="#FF5500"/>
-                                    <stop offset="55%" stop-color="#FF7A00"/>
-                                    <stop offset="100%" stop-color="#FFA500"/>
+                                <linearGradient id="swooshOrangeGradDark" x1="15" y1="95" x2="165" y2="20"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#FF5500" />
+                                    <stop offset="55%" stop-color="#FF7A00" />
+                                    <stop offset="100%" stop-color="#FFA500" />
                                 </linearGradient>
                             </defs>
 
-                            <!-- Globe Network Arc (Top-Left) -->
                             <g stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round">
-                                <path d="M 35 64 A 46 46 0 0 1 116 24" stroke="#3B82F6" stroke-width="2.8"/>
-                                <path d="M 41 44 Q 68 38 94 21"/>
-                                <path d="M 36 58 Q 62 52 84 37"/>
-                                <path d="M 60 22 Q 48 42 46 61"/>
-                                <path d="M 83 18 Q 70 36 67 51"/>
+                                <path d="M 35 64 A 46 46 0 0 1 116 24" stroke="#3B82F6" stroke-width="2.8" />
+                                <path d="M 41 44 Q 68 38 94 21" />
+                                <path d="M 36 58 Q 62 52 84 37" />
+                                <path d="M 60 22 Q 48 42 46 61" />
+                                <path d="M 83 18 Q 70 36 67 51" />
                             </g>
 
-                            <!-- Bold 'QA' Monogram -->
-                            <g fill="url(#qaBlueGradDark)" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="800" font-size="64" letter-spacing="-2">
+                            <g fill="url(#qaBlueGradDark)" font-family="'Plus Jakarta Sans', 'Inter', sans-serif"
+                                font-weight="800" font-size="64" letter-spacing="-2">
                                 <text x="34" y="88">QA</text>
                             </g>
-                            <path d="M 73 76 L 91 93 L 78 93 L 64 80 Z" fill="#1D4ED8"/>
+                            <path d="M 73 76 L 91 93 L 78 93 L 64 80 Z" fill="#1D4ED8" />
 
-                            <!-- Dynamic Orange Orbit Swoosh -->
-                            <path d="M 136 44 C 154 21, 134 9, 92 22 C 44 37, 11 72, 16 92 C 20 107, 50 106, 86 93 C 54 101, 29 98, 26 85 C 22 68, 52 40, 95 27 C 127 17, 141 26, 132 45 Z" fill="url(#swooshOrangeGradDark)"/>
+                            <path
+                                d="M 136 44 C 154 21, 134 9, 92 22 C 44 37, 11 72, 16 92 C 20 107, 50 106, 86 93 C 54 101, 29 98, 26 85 C 22 68, 52 40, 95 27 C 127 17, 141 26, 132 45 Z"
+                                fill="url(#swooshOrangeGradDark)" />
 
-                            <!-- Vertical Divider Line -->
-                            <line x1="163" y1="16" x2="163" y2="98" stroke="#334155" stroke-width="2"/>
+                            <line x1="163" y1="16" x2="163" y2="98" stroke="#334155" stroke-width="2" />
 
-                            <!-- 'Infotech' Wordmark -->
-                            <text x="177" y="70" fill="url(#textBlueGradDark)" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="800" font-size="52" letter-spacing="-1">Infotech</text>
+                            <text x="177" y="70" fill="url(#textBlueGradDark)"
+                                font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="800" font-size="52"
+                                letter-spacing="-1">Infotech</text>
 
-                            <!-- Tagline: Innovate • Connect • Grow -->
-                            <g font-family="'Inter', sans-serif" font-weight="600" font-size="14.5" fill="#93C5FD" letter-spacing="0.4">
+                            <g font-family="'Inter', sans-serif" font-weight="600" font-size="14.5" fill="#93C5FD"
+                                letter-spacing="0.4">
                                 <text x="179" y="93">Innovate</text>
-                                <circle cx="250" cy="88.5" r="3.5" fill="#FF6B00"/>
+                                <circle cx="250" cy="88.5" r="3.5" fill="#FF6B00" />
                                 <text x="262" y="93">Connect</text>
-                                <circle cx="333" cy="88.5" r="3.5" fill="#FF6B00"/>
+                                <circle cx="333" cy="88.5" r="3.5" fill="#FF6B00" />
                                 <text x="345" y="93">Grow</text>
                             </g>
                         </svg>
                     </a>
                     <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
-                        Premier IT Solutions provider specializing in Custom Web Development, High-ROI Digital Marketing, Professional CCTV Security Systems, and Corporate Computer AMC Maintenance.
+                        QA Infotech provides professional CCTV camera installation, surveillance systems, computer
+                        maintenance and Annual Maintenance Contracts for offices, commercial spaces and residential
+                        properties.
                     </p>
                     <div class="flex items-center space-x-3 pt-2">
-                        <a href="tel:+919248636887" aria-label="Call QA Infotech Phone" class="w-9 h-9 rounded-lg bg-slate-800 text-slate-300 hover:bg-corporate-blue hover:text-white flex items-center justify-center transition-all">
+                        <a href="tel:+919248636887" aria-label="Call QA Infotech"
+                            class="w-9 h-9 rounded-lg bg-slate-800 text-slate-300 hover:bg-corporate-blue hover:text-white flex items-center justify-center transition-all">
                             <i class="fa-solid fa-phone"></i>
                         </a>
-                        <a href="https://wa.me/919248636887" aria-label="Message QA Infotech WhatsApp" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-lg bg-slate-800 text-slate-300 hover:bg-emerald-600 hover:text-white flex items-center justify-center transition-all">
+                        <a href="https://wa.me/919248636887" aria-label="Message QA Infotech on WhatsApp"
+                            target="_blank" rel="noopener noreferrer"
+                            class="w-9 h-9 rounded-lg bg-slate-800 text-slate-300 hover:bg-emerald-600 hover:text-white flex items-center justify-center transition-all">
                             <i class="fa-brands fa-whatsapp"></i>
                         </a>
-                        <a href="mailto:info@qainfotech.in" aria-label="Email QA Infotech" class="w-9 h-9 rounded-lg bg-slate-800 text-slate-300 hover:bg-brand-orange hover:text-white flex items-center justify-center transition-all">
+                        <a href="mailto:info@qainfotech.in" aria-label="Email QA Infotech"
+                            class="w-9 h-9 rounded-lg bg-slate-800 text-slate-300 hover:bg-brand-orange hover:text-white flex items-center justify-center transition-all">
                             <i class="fa-solid fa-envelope"></i>
                         </a>
                     </div>
                 </div>
 
-                <!-- Col 2: Quick Links (2 cols) -->
+                <!-- Quick Links -->
                 <div class="lg:col-span-2 space-y-3">
                     <h3 class="font-heading font-bold text-white text-base">Quick Links</h3>
                     <ul class="space-y-2 text-sm text-slate-400">
                         <li><a href="#home" class="hover:text-brand-orange transition-colors">Home</a></li>
+                        <li><a href="#cctv" class="hover:text-brand-orange transition-colors">CCTV Solutions</a></li>
+                        <li><a href="#amc" class="hover:text-brand-orange transition-colors">Computer AMC</a></li>
+                        <li><a href="#industries" class="hover:text-brand-orange transition-colors">Industries We
+                                Serve</a></li>
                         <li><a href="#about" class="hover:text-brand-orange transition-colors">About Us</a></li>
-                        <li><a href="#services" class="hover:text-brand-orange transition-colors">Services Grid</a></li>
-                        <li><a href="#why-us" class="hover:text-brand-orange transition-colors">Why Choose Us</a></li>
-                        <li><a href="#contact" class="hover:text-brand-orange transition-colors">Contact Form</a></li>
+                        <li><a href="#contact" class="hover:text-brand-orange transition-colors">Contact</a></li>
                     </ul>
                 </div>
 
-                <!-- Col 3: Services Offered (3 cols) -->
+                <!-- Services -->
                 <div class="lg:col-span-3 space-y-3">
-                    <h3 class="font-heading font-bold text-white text-base">Services Provided</h3>
+                    <h3 class="font-heading font-bold text-white text-base">Services</h3>
                     <ul class="space-y-2 text-sm text-slate-400">
-                        <li><a href="#services" onclick="preselectService('Web Development')" class="hover:text-corporate-blue transition-colors">Web Development & Apps</a></li>
-                        <li><a href="#services" onclick="preselectService('Digital Marketing')" class="hover:text-corporate-blue transition-colors">Digital Marketing & SEO</a></li>
-                        <li><a href="#services" onclick="preselectService('CCTV Solutions')" class="hover:text-corporate-blue transition-colors">CCTV & Surveillance Setup</a></li>
-                        <li><a href="#services" onclick="preselectService('Computer Maintenance')" class="hover:text-corporate-blue transition-colors">Computer AMC & Hardware Repair</a></li>
+                        <li><a href="#contact" onclick="preselectService('CCTV &amp; Security Camera Installation')"
+                                class="hover:text-corporate-blue transition-colors">CCTV Camera Installation</a></li>
+                        <li><a href="#contact" onclick="preselectService('CCTV Maintenance &amp; Troubleshooting')"
+                                class="hover:text-corporate-blue transition-colors">CCTV Maintenance &amp;
+                                Troubleshooting</a></li>
+                        <li><a href="#contact" onclick="preselectService('Computer AMC for Offices')"
+                                class="hover:text-corporate-blue transition-colors">Computer AMC for Offices</a></li>
+                        <li><a href="#contact" onclick="preselectService('Computer Maintenance &amp; Repair')"
+                                class="hover:text-corporate-blue transition-colors">Computer Repair &amp; Upgrades</a>
+                        </li>
+                        <li><a href="#contact" onclick="preselectService('Network &amp; IT Infrastructure Support')"
+                                class="hover:text-corporate-blue transition-colors">Network &amp; IT Infrastructure</a>
+                        </li>
+                        <li><a href="#other-services" class="hover:text-corporate-blue transition-colors">Web
+                                Development &amp; Digital Marketing</a></li>
                     </ul>
                 </div>
 
-                <!-- Col 4: Contact Direct (3 cols) -->
+                <!-- Contact -->
                 <div class="lg:col-span-3 space-y-3">
                     <h3 class="font-heading font-bold text-white text-base">Direct Contact</h3>
                     <div class="space-y-2 text-sm text-slate-400">
@@ -1086,10 +1723,16 @@
                             <i class="fa-solid fa-phone text-brand-orange"></i>
                             <a href="tel:+919248636887" class="hover:text-brand-orange">+91 92486 36887</a>
                         </div>
-                        <p class="text-xs text-slate-400">Available Mon - Sat for on-site & remote IT assistance.</p>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-envelope text-corporate-blue"></i>
+                            <a href="mailto:info@qainfotech.in" class="hover:text-brand-orange">info@qainfotech.in</a>
+                        </div>
+                        <p class="text-xs text-slate-400 pt-1">Available Mon – Sat for CCTV installation and computer
+                            maintenance enquiries.</p>
                         <div class="pt-2">
-                            <a href="#contact" class="inline-block px-4 py-2 text-xs font-bold bg-brand-orange text-white rounded-lg hover:bg-brand-orangeHover transition-all">
-                                Request Callback
+                            <a href="#contact"
+                                class="inline-block px-4 py-2 text-xs font-bold bg-brand-orange text-white rounded-lg hover:bg-brand-orangeHover transition-all">
+                                Request a Callback
                             </a>
                         </div>
                     </div>
@@ -1097,13 +1740,12 @@
 
             </div>
 
-            <!-- Bottom Copyright Bar -->
             <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">
                 <div>
                     &copy; <span id="current-year"></span> <strong>QA Infotech</strong>. All Rights Reserved.
                 </div>
                 <div class="flex items-center space-x-4">
-                    <span>Innovate • Connect • Grow</span>
+                    <span>Innovate &bull; Connect &bull; Grow</span>
                     <span>|</span>
                     <a href="tel:+919248636887" class="hover:text-slate-300">Call +91 92486 36887</a>
                 </div>
@@ -1112,196 +1754,118 @@
     </footer>
 
     <!-- FLOATING WHATSAPP BUTTON -->
-    <a href="https://wa.me/919248636887?text=Hello%20QA%20Infotech%2C%20I%20would%20like%20to%20inquire%20about%20your%20IT%20services." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-50 group flex items-center">
-        <!-- Floating Tooltip -->
-        <span class="mr-3 px-3 py-1.5 bg-slate-900 text-white text-xs font-bold rounded-lg shadow-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none hidden sm:inline-block">
+    <a href="https://wa.me/919248636887?text=Hello%20QA%20Infotech%2C%20I%20would%20like%20to%20enquire%20about%20CCTV%20installation%20and%20computer%20AMC%20services."
+        target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+        class="fixed bottom-6 right-6 z-50 group flex items-center">
+        <span
+            class="mr-3 px-3 py-1.5 bg-slate-900 text-white text-xs font-bold rounded-lg shadow-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none hidden sm:inline-block">
             Chat with QA Infotech (+91 92486 36887)
         </span>
-        <div class="w-14 h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full flex items-center justify-center text-2xl shadow-2xl animate-pulse-slow">
+        <div
+            class="w-14 h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full flex items-center justify-center text-2xl shadow-2xl animate-pulse-slow">
             <i class="fa-brands fa-whatsapp"></i>
         </div>
     </a>
 
     <!-- FLOATING BACK TO TOP BUTTON -->
-    <button id="back-to-top" aria-label="Back to top" class="fixed bottom-6 right-24 z-50 w-12 h-12 bg-navy-900 text-white rounded-full flex items-center justify-center text-lg shadow-xl opacity-0 pointer-events-none transition-all duration-300 hover:bg-corporate-blue">
+    <button id="back-to-top" aria-label="Back to top"
+        class="fixed bottom-6 right-24 z-50 w-12 h-12 bg-navy-900 text-white rounded-full flex items-center justify-center text-lg shadow-xl opacity-0 pointer-events-none transition-all duration-300 hover:bg-corporate-blue">
         <i class="fa-solid fa-arrow-up"></i>
     </button>
 
     <!-- JAVASCRIPT LOGIC -->
     <script>
-        // Set Copyright Year
+        /* ---------------------------------------------------------
+           0. HELPERS
+        --------------------------------------------------------- */
+        function escapeHtml(value) {
+            return String(value)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function getFieldValue(id) {
+            var el = document.getElementById(id);
+            if (!el) return '';
+            var value = (el.value || '').trim();
+            return value;
+        }
+
+        /* ---------------------------------------------------------
+           1. COPYRIGHT YEAR
+        --------------------------------------------------------- */
         document.getElementById('current-year').textContent = new Date().getFullYear();
 
-        // 1. MOBILE MENU TOGGLE
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const menuIcon = document.getElementById('menu-icon');
+        /* ---------------------------------------------------------
+           2. MOBILE MENU TOGGLE
+        --------------------------------------------------------- */
+        var mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        var mobileMenu = document.getElementById('mobile-menu');
+        var menuIcon = document.getElementById('menu-icon');
 
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-            if(mobileMenu.classList.contains('hidden')) {
+        function closeMobileMenu() {
+            mobileMenu.classList.add('hidden');
+            menuIcon.classList.remove('fa-xmark');
+            menuIcon.classList.add('fa-bars');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        }
+
+        mobileMenuBtn.addEventListener('click', function () {
+            var isHidden = mobileMenu.classList.toggle('hidden');
+            if (isHidden) {
                 menuIcon.classList.remove('fa-xmark');
                 menuIcon.classList.add('fa-bars');
             } else {
                 menuIcon.classList.remove('fa-bars');
                 menuIcon.classList.add('fa-xmark');
             }
+            mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
         });
 
-        // Close mobile drawer on link click
-        document.querySelectorAll('.mobile-nav-link').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-                menuIcon.classList.remove('fa-xmark');
-                menuIcon.classList.add('fa-bars');
-            });
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+            link.addEventListener('click', closeMobileMenu);
         });
 
-        // 2. HERO CANVAS PARTICLES ANIMATION
-        const canvas = document.getElementById('particles-canvas');
-        const ctx = canvas.getContext('2d');
-        let particles = [];
-        let mouse = { x: null, y: null, radius: 120 };
-
-        function resizeCanvas() {
-            canvas.width = canvas.parentElement.clientWidth;
-            canvas.height = canvas.parentElement.clientHeight;
-        }
-        window.addEventListener('resize', resizeCanvas);
-        resizeCanvas();
-
-        window.addEventListener('mousemove', (e) => {
-            const rect = canvas.getBoundingClientRect();
-            mouse.x = e.clientX - rect.left;
-            mouse.y = e.clientY - rect.top;
-        });
-
-        class Particle {
-            constructor() {
-                this.x = Math.random() * canvas.width;
-                this.y = Math.random() * canvas.height;
-                this.size = Math.random() * 2 + 1;
-                this.speedX = (Math.random() - 0.5) * 1.2;
-                this.speedY = (Math.random() - 0.5) * 1.2;
-                this.color = Math.random() > 0.3 ? '#0052CC' : '#FF6B00';
-            }
-
-            update() {
-                this.x += this.speedX;
-                this.y += this.speedY;
-
-                if (this.x > canvas.width || this.x < 0) this.speedX = -this.speedX;
-                if (this.y > canvas.height || this.y < 0) this.speedY = -this.speedY;
-
-                // Mouse interaction
-                if (mouse.x && mouse.y) {
-                    let dx = mouse.x - this.x;
-                    let dy = mouse.y - this.y;
-                    let distance = Math.sqrt(dx * dx + dy * dy);
-                    if (distance < mouse.radius) {
-                        this.x -= dx * 0.02;
-                        this.y -= dy * 0.02;
-                    }
-                }
-            }
-
-            draw() {
-                ctx.fillStyle = this.color;
-                ctx.beginPath();
-                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                ctx.fill();
-            }
-        }
-
-        function initParticles() {
-            particles = [];
-            const count = Math.min(Math.floor((canvas.width * canvas.height) / 10000), 70);
-            for (let i = 0; i < count; i++) {
-                particles.push(new Particle());
-            }
-        }
-        initParticles();
-
-        function connectParticles() {
-            for (let a = 0; a < particles.length; a++) {
-                for (let b = a; b < particles.length; b++) {
-                    let dx = particles[a].x - particles[b].x;
-                    let dy = particles[a].y - particles[b].y;
-                    let dist = Math.sqrt(dx * dx + dy * dy);
-
-                    if (dist < 110) {
-                        ctx.strokeStyle = `rgba(0, 82, 204, ${1 - dist / 110})`;
-                        ctx.lineWidth = 0.6;
-                        ctx.beginPath();
-                        ctx.moveTo(particles[a].x, particles[a].y);
-                        ctx.lineTo(particles[b].x, particles[b].y);
-                        ctx.stroke();
-                    }
-                }
-            }
-        }
-
-        function animateParticles() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-            particles.forEach(p => {
-                p.update();
-                p.draw();
-            });
-            connectParticles();
-            requestAnimationFrame(animateParticles);
-        }
-        animateParticles();
-
-        // 3. SERVICE FILTERING TABS
-        const filterBtns = document.querySelectorAll('.service-filter-btn');
-        const serviceCards = document.querySelectorAll('.service-card');
-
-        filterBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                filterBtns.forEach(b => {
-                    b.classList.remove('bg-corporate-blue', 'text-white', 'shadow-md');
-                    b.classList.add('bg-white', 'text-slate-600', 'border', 'border-slate-200');
-                });
-                btn.classList.remove('bg-white', 'text-slate-600', 'border', 'border-slate-200');
-                btn.classList.add('bg-corporate-blue', 'text-white', 'shadow-md');
-
-                const filter = btn.getAttribute('data-filter');
-
-                serviceCards.forEach(card => {
-                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
-                        card.style.display = 'block';
-                        setTimeout(() => card.style.opacity = '1', 50);
-                    } else {
-                        card.style.opacity = '0';
-                        setTimeout(() => card.style.display = 'none', 300);
-                    }
-                });
-            });
-        });
-
-        // 4. PRESELECT SERVICE FROM CARD BUTTONS
+        /* ---------------------------------------------------------
+           3. PRESELECT SERVICE IN THE CONTACT FORM
+        --------------------------------------------------------- */
         function preselectService(serviceName) {
-            const select = document.getElementById('serviceSelect');
+            var select = document.getElementById('serviceSelect');
             if (select) {
                 select.value = serviceName;
             }
         }
+        window.preselectService = preselectService;
 
-        // 5. SCROLL REVEAL ANIMATION & BACK TO TOP BUTTON
-        const backToTopBtn = document.getElementById('back-to-top');
+        /* ---------------------------------------------------------
+           4. SCROLL REVEAL ANIMATION
+        --------------------------------------------------------- */
+        var revealElements = document.querySelectorAll('.reveal');
 
-        window.addEventListener('scroll', () => {
-            // Reveal sections
-            const reveals = document.querySelectorAll('.reveal');
-            reveals.forEach(el => {
-                const windowHeight = window.innerHeight;
-                const elementTop = el.getBoundingClientRect().top;
-                if (elementTop < windowHeight - 80) {
-                    el.classList.add('active');
-                }
-            });
+        if ('IntersectionObserver' in window) {
+            var revealObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
 
-            // Back to top button visibility
+            revealElements.forEach(function (el) { revealObserver.observe(el); });
+        } else {
+            revealElements.forEach(function (el) { el.classList.add('active'); });
+        }
+
+        /* ---------------------------------------------------------
+           5. BACK TO TOP BUTTON
+        --------------------------------------------------------- */
+        var backToTopBtn = document.getElementById('back-to-top');
+
+        window.addEventListener('scroll', function () {
             if (window.scrollY > 400) {
                 backToTopBtn.classList.remove('opacity-0', 'pointer-events-none');
                 backToTopBtn.classList.add('opacity-100');
@@ -1311,79 +1875,75 @@
             }
         });
 
-        backToTopBtn.addEventListener('click', () => {
+        backToTopBtn.addEventListener('click', function () {
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
 
-        // Trigger reveal check once on load
-        window.dispatchEvent(new Event('scroll'));
+        /* ---------------------------------------------------------
+           6. CONTACT FORM SUBMISSION
+        --------------------------------------------------------- */
+        var contactForm = document.getElementById('qa-contact-form');
+        var formToast = document.getElementById('form-toast');
 
-        // 6. STATS COUNTER ANIMATION
-        let animatedStats = false;
-        const statsSection = document.getElementById('stats-counter-bar');
-        
-        function runCounter() {
-            if (!statsSection) return;
-            const rect = statsSection.getBoundingClientRect();
-            if (rect.top < window.innerHeight && !animatedStats) {
-                animatedStats = true;
-                const counters = document.querySelectorAll('.stat-number');
-                counters.forEach(counter => {
-                    const target = +counter.getAttribute('data-target');
-                    let count = 0;
-                    const speed = target / 40;
-                    const updateCount = () => {
-                        count += speed;
-                        if (count < target) {
-                            counter.innerText = Math.ceil(count) + (target === 500 ? '+' : target === 99 ? '%' : target === 24 ? '' : '+');
-                            setTimeout(updateCount, 40);
-                        } else {
-                            counter.innerText = target + (target === 500 ? '+' : target === 99 ? '%' : target === 24 ? '' : '+');
-                        }
-                    };
-                    updateCount();
-                });
-            }
-        }
-        window.addEventListener('scroll', runCounter);
-
-        // 7. FORM SUBMISSION & WHATSAPP INTEGRATION
-        const contactForm = document.getElementById('qa-contact-form');
-        const formToast = document.getElementById('form-toast');
-        const sendWhatsappBtn = document.getElementById('send-whatsapp-btn');
-
-        contactForm.addEventListener('submit', (e) => {
+        contactForm.addEventListener('submit', function (e) {
             e.preventDefault();
 
-            const name = document.getElementById('fullName').value;
-            const phone = document.getElementById('phoneNumber').value;
-            const email = document.getElementById('emailAddress').value;
-            const service = document.getElementById('serviceSelect').value;
+            var name = getFieldValue('fullName');
+            var phone = getFieldValue('phoneNumber');
+            var email = getFieldValue('emailAddress');
+            var service = getFieldValue('serviceSelect');
 
-            // Show Toast Success Banner
-            formToast.className = 'mb-6 p-4 rounded-xl text-sm font-medium transition-all bg-emerald-100 border border-emerald-300 text-emerald-800';
-            formToast.innerHTML = `<i class="fa-solid fa-circle-check mr-2"></i> Thank you <strong>${name}</strong>! Your inquiry for <strong>${service}</strong> has been received. Our team will contact you shortly at ${phone}.`;
+            if (!name || !phone || !email || !service) {
+                formToast.className = 'mb-6 p-4 rounded-xl text-sm font-medium bg-red-50 border border-red-300 text-red-700';
+                formToast.innerHTML = '<i class="fa-solid fa-circle-exclamation mr-2"></i>Please fill in your name, phone number, email address and the service you require.';
+                formToast.classList.remove('hidden');
+                return;
+            }
+
+            formToast.className = 'mb-6 p-4 rounded-xl text-sm font-medium bg-emerald-50 border border-emerald-300 text-emerald-800';
+            formToast.innerHTML = '<i class="fa-solid fa-circle-check mr-2"></i>Thank you <strong>' + escapeHtml(name) + '</strong>! Your enquiry for <strong>' + escapeHtml(service) + '</strong> has been received. Our team will contact you at ' + escapeHtml(phone) + '.';
             formToast.classList.remove('hidden');
 
             contactForm.reset();
 
-            setTimeout(() => {
+            setTimeout(function () {
                 formToast.classList.add('hidden');
-            }, 8000);
+            }, 9000);
         });
 
-        sendWhatsappBtn.addEventListener('click', () => {
-            const name = document.getElementById('fullName').value || 'Customer';
-            const phone = document.getElementById('phoneNumber').value || 'Not provided';
-            const email = document.getElementById('emailAddress').value || 'Not provided';
-            const service = document.getElementById('serviceSelect').value || 'General IT Inquiry';
-            const details = document.getElementById('projectDetails').value || 'None';
+        /* ---------------------------------------------------------
+           7. WHATSAPP ENQUIRY (pre-filled from the form)
+        --------------------------------------------------------- */
+        var sendWhatsappBtn = document.getElementById('send-whatsapp-btn');
 
-            const message = `Hello QA Infotech,%0A%0AI would like to submit an inquiry:%0A- *Name:* ${encodeURIComponent(name)}%0A- *Phone:* ${encodeURIComponent(phone)}%0A- *Email:* ${encodeURIComponent(email)}%0A- *Service Required:* ${encodeURIComponent(service)}%0A- *Details:* ${encodeURIComponent(details)}`;
+        sendWhatsappBtn.addEventListener('click', function () {
+            var name = getFieldValue('fullName') || 'Not provided';
+            var phone = getFieldValue('phoneNumber') || 'Not provided';
+            var email = getFieldValue('emailAddress') || 'Not provided';
+            var service = getFieldValue('serviceSelect') || 'General enquiry';
+            var propertyType = getFieldValue('propertyType') || 'Not specified';
+            var cameraCount = getFieldValue('cameraCount') || 'Not specified';
+            var computerCount = getFieldValue('computerCount') || 'Not specified';
+            var details = getFieldValue('projectDetails') || 'Not specified';
 
-            const whatsappUrl = `https://wa.me/919248636887?text=${message}`;
+            var messageLines = [
+                'Hello QA Infotech,',
+                '',
+                'I would like to make an enquiry:',
+                '*Name:* ' + name,
+                '*Phone:* ' + phone,
+                '*Email:* ' + email,
+                '*Service Required:* ' + service,
+                '*Property / Business Type:* ' + propertyType,
+                '*CCTV Cameras Required:* ' + cameraCount,
+                '*Computers Requiring Maintenance:* ' + computerCount,
+                '*Requirement Details:* ' + details
+            ];
+
+            var whatsappUrl = 'https://wa.me/919248636887?text=' + encodeURIComponent(messageLines.join('\n'));
             window.open(whatsappUrl, '_blank');
         });
     </script>
 </body>
+
 </html>
